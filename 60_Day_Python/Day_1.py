@@ -1,9 +1,8 @@
-# Exercise 1 — Personal information (Easy)
-
+# Exercise 1 — Personal information
 
 # User se name, age aur city input lo. Teeno print karo.
 
-'''
+
 name = input("Enter your name: ")
 age = int(input("Enter your age: "))
 city = input("Enter your city: ")
@@ -12,14 +11,9 @@ print("Name:", name)
 print("Age:", age)
 print("City:", city)
 
-'''
-# ********************************************************************************************************************
-
-
 # Exercise 2 — Calculator
 # Do numbers input lo aur unka addition, subtraction, multiplication aur division print karo.
 
-'''
 num_1 = int(input("Enter 1st Number: "))
 num_2 = int(input("Enter 2nd Number: "))
 
@@ -32,16 +26,14 @@ print(f"Multiplication {num_1 * num_2}")
 if num_2 != 0:
     print(f"Division {num_1 / num_2}")
 else:
-    print("Division by zero in not possible")
+    print("Division by zero is not possible")
 
-'''
 
 # ********************************************************************************************************************
 
 # Exercise 3 — Even or odd
 # User se number lo. Check karo ke number even hai ya odd. % operator use karo.
 
-'''
 num = int(input("Enter a number: "))
 
 if num == 0:
@@ -53,14 +45,9 @@ elif num % 2 == 0:
 else:
     print("The number is Odd")
 
-'''
-
-# ********************************************************************************************************************
-
-
 # Exercise 4 — Grade calculator
 # Marks input lo aur if-elif-else se grade calculate karo.
-'''
+
 marks = int(input("Enter your F.Sc marks: "))
 
 if marks < 0 or marks > 1200:
@@ -86,9 +73,7 @@ else:
     else:
         print("Fail")
 
-    # print(f"Percentage: {percentage:.2f}%")
-
-'''
+    print(f"Percentage: {percentage:.2f}%")
 
 
 
