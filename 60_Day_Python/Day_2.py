@@ -7,3 +7,8 @@ Aaj hum Python ke 4 important data structures revise aur practice karenge:
 4. Dictionary — key-value pairs mein data store karna.
 
 '''
+
+# list
+
+number = [1,2,3,4]
+print(type(number))
