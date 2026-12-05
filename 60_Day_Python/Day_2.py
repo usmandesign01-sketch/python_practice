@@ -12,13 +12,34 @@ Aaj hum Python ke 4 important data structures revise aur practice karenge:
 
 number = [1,2,3,4]
 brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
-for i in brother:
-    print(i)
+# for i in brother:
+#     print(i)
 
-if "Usman" in brother:
-    print("Yes, This name is available")
-else:
-    print("Not found")
-number[0] = 9 # mutable I change the value from 1 to 9
-print(number)
-print(type(number))
+# if "Usman" in brother:
+#     print("Yes, This name is available")
+# else:
+#     print("Not found")
+# number[0] = 9 # mutable I change the value from 1 to 9
+# print(number)
+# print(type(number))
+
+
+# ********************************************************************************
+
+# Example 1: For shoping cart. This code is only work for single product only
+
+bill = []
+
+while True:
+    item = input("Add Items: ")
+    if item == "print" or item == "Print":
+        break
+
+
+    if item in bill:
+        print("Already in cart")
+    else:
+        bill.append(item)
+
+print("Total Items: ",len(bill))
+print("Your Items are: ", bill)
