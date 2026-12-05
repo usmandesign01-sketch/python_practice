@@ -31,7 +31,7 @@ if age < 18  :
     print("You are not allowed for voting. Thank You!")
 
 elif age  > 70 :
-    print("You are over age . You are not allowed for voting ")
+    print("You are over age . You are not allowed for voting. ")
 
 else : 
     print("Please go ahead. Thank you. ")

@@ -1,7 +1,7 @@
 # File I/O hota hi kyun? Use kaha hota hai?
 '''
 Jab program band ho jata hai to RAM ka data delete ho jata jai.
-File I/O se hum data ko hamesha ke liye save kar dete hain.  
+File I/O se hum data ko hamesha ke liye save kar dete hain..  
 
 '''
 # a = open ("text.txt", "r")
