@@ -47,13 +47,18 @@ print("Your Items are: ", bill)
 
 # *******************************************************************************************************************
 
-# Example 2: Dictionary
+# Example 2: list
 
-mart_list = {
-    "apple" == "200",
-    "banana" == "150",
-    "milk" == "290"
-}
+# Create a list containing five shopping items.
+# Print the first item.
+# Add one new item using append().
+# Remove one item using remove().
+# Print the final list.
+# Print the total number of items using len().
 
-for item in mart_list:
-    print(item)
+shop = ["tomato","potato","oil","chicken","bread"]
+shop.append("masala")
+shop.remove("oil")
+print(shop[0])
+print("Total Items: ",len(shop))
+print("Final List: ",shop)
