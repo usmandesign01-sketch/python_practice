@@ -77,10 +77,10 @@ tup = ("apple", "banana", "cherry")
 
 # Example 1 for tuple
 
-country = ("pakistan", "india", "bangladaish", "afghanistan", "dubai")
-print("The first country is", country[0])
-print("The last country is", country[4])
-print("Total countries:", len(country))
+# country = ("pakistan", "india", "bangladaish", "afghanistan", "dubai")
+# print("The first country is", country[0])
+# print("The last country is", country[4])
+# print("Total countries:", len(country))
 
 
 # *******************************************************************************************************************
@@ -89,8 +89,30 @@ print("Total countries:", len(country))
 # Set is a collection of unique values. writing a set in python is done by using curly brackets {}. 
 # Sets are unordered, so you cannot be sure in which order the items will appear. 
 
-num = {10, 20, 30, 20, 40, 10, 50}
-num.add(60) # add new value
-num.remove(30) # remove value
-print("Final Set:", num)
-print("Total Unique Values:", len(num))
+# num = {10, 20, 30, 20, 40, 10, 50}
+# num.add(60) # add new value
+# num.remove(30) # remove value
+# print("Final Set:", num)
+# print("Total Unique Values:", len(num))
+
+
+# *******************************************************************************************************************
+
+# dictionary
+# a dictionary is a collection which is unordered, changeable and indexed. 
+# In Python dictionaries are written with curly brackets, and they have keys and values.
+
+laptop = {
+    "brand": "Dell",
+    "ram": "16GB",
+    "processor": "Intel i7",
+    "price": 80000
+}
+
+print(laptop["brand"])
+laptop["ram"] = "32GB"
+laptop.pop("price")
+print(laptop["ram"])
+laptop["color"] = "Black"
+print(laptop)
+
