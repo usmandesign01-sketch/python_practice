@@ -27,7 +27,7 @@ brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
 # *******************************************************************************************************************
 
 # Example 1: For shoping cart. This code is only work for single product only
-
+'''
 bill = []
 
 while True:
@@ -43,6 +43,17 @@ while True:
 
 print("Total Items: ",len(bill))
 print("Your Items are: ", bill)
-
+'''
 
 # *******************************************************************************************************************
+
+# Example 2: Dictionary
+
+mart_list = {
+    "apple" == "200",
+    "banana" == "150",
+    "milk" == "290"
+}
+
+for item in mart_list:
+    print(item)
