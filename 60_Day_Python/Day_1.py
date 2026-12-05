@@ -11,6 +11,8 @@ print("Name:", name)
 print("Age:", age)
 print("City:", city)
 
+# ********************************************************************************************************************
+
 # Exercise 2 — Calculator
 # Do numbers input lo aur unka addition, subtraction, multiplication aur division print karo.
 
@@ -44,6 +46,8 @@ elif num % 2 == 0:
 
 else:
     print("The number is Odd")
+
+# ********************************************************************************************************************
 
 # Exercise 4 — Grade calculator
 # Marks input lo aur if-elif-else se grade calculate karo.
