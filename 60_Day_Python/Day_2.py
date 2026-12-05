@@ -11,6 +11,9 @@ Aaj hum Python ke 4 important data structures revise aur practice karenge:
 # list
 
 number = [1,2,3,4]
+brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
+for i in brother:
+    print(i)
 number[0] = 9 # mutable I change the value from 1 to 9
 print(number)
 print(type(number))
