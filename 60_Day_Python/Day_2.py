@@ -24,7 +24,7 @@ brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
 # print(type(number))
 
 
-# ********************************************************************************
+# *******************************************************************************************************************
 
 # Example 1: For shoping cart. This code is only work for single product only
 
@@ -43,3 +43,6 @@ while True:
 
 print("Total Items: ",len(bill))
 print("Your Items are: ", bill)
+
+
+# *******************************************************************************************************************
