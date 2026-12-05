@@ -56,9 +56,41 @@ print("Your Items are: ", bill)
 # Print the final list.
 # Print the total number of items using len().
 
+'''
 shop = ["tomato","potato","oil","chicken","bread"]
 shop.append("masala")
 shop.remove("oil")
 print(shop[0])
 print("Total Items: ",len(shop))
 print("Final List: ",shop)
+'''
+
+# *******************************************************************************************************************
+
+# Tuples
+
+# what is a tuple? A tuple is a collection which is ordered and unchangeable. In Python tuples are written with round brackets.
+
+tup = ("apple", "banana", "cherry")
+# tup [1] = "orange" # This will give an error because tuples are immutable
+# print(tup)
+
+# Example 1 for tuple
+
+country = ("pakistan", "india", "bangladaish", "afghanistan", "dubai")
+print("The first country is", country[0])
+print("The last country is", country[4])
+print("Total countries:", len(country))
+
+
+# *******************************************************************************************************************
+
+# Sets
+# Set is a collection of unique values. writing a set in python is done by using curly brackets {}. 
+# Sets are unordered, so you cannot be sure in which order the items will appear. 
+
+num = {10, 20, 30, 20, 40, 10, 50}
+num.add(60) # add new value
+num.remove(30) # remove value
+print("Final Set:", num)
+print("Total Unique Values:", len(num))
