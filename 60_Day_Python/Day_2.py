@@ -116,3 +116,4 @@ print(laptop["ram"])
 laptop["color"] = "Black"
 print(laptop)
 
+print(laptop["brand"])
