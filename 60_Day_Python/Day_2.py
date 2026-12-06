@@ -74,6 +74,8 @@ print("Final List: ",shop)
 # task.remove("Clean D Drive")
 # for x in task:
 #     print(x)
+
+
 # ******************************************************************************
 
 # Tuples
@@ -91,8 +93,22 @@ tup = ("apple", "banana", "cherry")
 # print("The last country is", country[4])
 # print("Total countries:", len(country))
 
+# *****************************************************************
 
-# *******************************************************************************************************************
+# days = ("Monday", "Tuesday", "Wednesday")
+# print(days[1])
+
+# names = ["Usman", "Ali", "Usman", "Khan", "Ali"]
+# print(set(names))
+
+# students = { "name" : "usman", "age" : 20, "city" : "Karachi", "exam_passed" : True }
+# students["language"] = "Python"
+# students["age"] = 21
+
+# for x,y in students.items(): # .items() > why we use items() method to get both key and value from dictionary
+#     print(f"{x} : {y}")
+
+# ***************************************************************************
 
 # Sets
 # Set is a collection of unique values. writing a set in python is done by using curly brackets {}. 
