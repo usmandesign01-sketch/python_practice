@@ -63,7 +63,17 @@ print(shop[0])
 print("Total Items: ",len(shop))
 print("Final List: ",shop)
 '''
+# *******************************************************************************************************************
 
+# task = []
+
+# task.append("Study python")
+# task.append("Clean D Drive")
+# task.append("Drink Chai")
+
+# task.remove("Clean D Drive")
+# for x in task:
+#     print(x)
 # *******************************************************************************************************************
 
 # Tuples
