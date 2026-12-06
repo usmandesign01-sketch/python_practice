@@ -1,6 +1,5 @@
 '''
 Day 2 — Python Data Structures
-Aaj hum Python ke 4 important data structures revise aur practice karenge:
 1. List — multiple values store karna; mutable.
 2. Tuple — multiple values store karna; immutable.
 3. Set — unique values store karna; duplicates remove.
