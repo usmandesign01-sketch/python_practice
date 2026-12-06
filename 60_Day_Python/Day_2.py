@@ -121,7 +121,7 @@ tup = ("apple", "banana", "cherry")
 # print("Total Unique Values:", len(num))
 
 
-# *******************************************************************************************************************
+# ***************************************************************************
 
 # dictionary
 # a dictionary is a collection which is unordered, changeable and indexed. 
@@ -142,3 +142,11 @@ laptop["color"] = "Black"
 print(laptop)
 
 print(laptop["brand"])
+
+# ****************************************
+
+my_data = {"Games" : ["GTA iv"]}
+my_data["Subjects"] = ["Python"]
+
+for x, y in my_data.items():
+    print(f"{x} : {y}")
