@@ -10,7 +10,7 @@ Day 2 — Python Data Structures
 # list
 
 number = [1,2,3,4]
-brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
+brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Ahmad", "Usman"]
 # for i in brother:
 #     print(i)
 
@@ -26,7 +26,7 @@ brother = ["Sheheryar", "Osama Khan", "Hamza Khan", "Saima", "Usman"]
 # *******************************************************************************************************************
 
 # Example 1: For shoping cart. This code is only work for single product only
-'''
+
 bill = []
 
 while True:
@@ -42,7 +42,7 @@ while True:
 
 print("Total Items: ",len(bill))
 print("Your Items are: ", bill)
-'''
+
 
 # *******************************************************************************************************************
 
