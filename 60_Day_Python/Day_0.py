@@ -9,4 +9,17 @@ A Python is a high_level, general-purpose, interpreted programming language,
 
 It is used for web development, data analysis, artificial intelligence, scientific computing, and more.
 Python has a large standard library that provides many useful modules and functions.
+
+'''
+
+# Why do we use Python?
+'''
+Imagine you have to rename 4000 pictures in your computer. You can do it manually, but it will take a lot of time and effort.
+Instead, you can write a Python script that will rename all the pictures in a few seconds.
+
+Common uses of Python include:
+Web development (server-side), software development, mathematics, system scripting.
+Airtificial Intelligence, Machine Learning, Data Science, and more.
+Automation of repetitive tasks, such as renaming files, sending emails, or scraping data from websites.
+
 '''
