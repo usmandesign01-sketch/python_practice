@@ -23,3 +23,14 @@ Airtificial Intelligence, Machine Learning, Data Science, and more.
 Automation of repetitive tasks, such as renaming files, sending emails, or scraping data from websites.
 
 '''
+
+# What is programming language?
+
+'''
+Programming is a set of instruction and rules used to commuicate with a computer and tell them what to do.
+It's a way to write code that can be executed by a computer to perform specific tasks or solve problems.
+
+For Example, if you want to print a number on the screen, you can write a program in Python like this:
+print(5)
+
+'''
