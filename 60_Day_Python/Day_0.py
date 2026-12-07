@@ -34,3 +34,17 @@ For Example, if you want to print a number on the screen, you can write a progra
 print(5)
 
 '''
+# Interpreter vs Compiler
+
+'''
+Interpreter:
+            . Translate code line by line
+            . Execute code directly without compiling first
+            . Example, Python
+
+Compiler: 
+            . Translate entire code to a machine code
+            . Create executable file before running
+            . Example, C, C++.            
+
+'''
