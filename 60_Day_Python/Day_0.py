@@ -48,3 +48,7 @@ Compiler:
             . Example, C, C++.            
 
 '''
+
+print("Hello, World")
+print("Goal is to master Python in 60 days")
+print("Python is uses in AI, Automation and web-development")
