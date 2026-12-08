@@ -63,8 +63,9 @@ else:
     bill = 200 * general_unit_rate + (user_units - 200) * expensive_unit_rate
     print(f"Electricity bill: {bill}")
 
-'''    
+'''
 
+'''
 # Day 3 — Final Challenge: Shopping Discount Calculator 🛒
 actual_amount = float(input("Enter your shopping amount: "))
 
@@ -86,3 +87,54 @@ print("\n=== Bill Summary ===")
 print(f"Actual Amount: {actual_amount:.2f}")
 print(f"Discount ({discount_percent}%): {discount:.2f}")
 print(f"Final Amount: {final_amount:.2f}")
+'''
+
+# Code ko samajhne ke liye niche explanation di gayi hai:
+'''
+Farz karein aapke variables mein yeh numbers save hain:
+• actual_amount = 5000
+• discount_percent = 10
+• discount = 500
+• final_amount = 4500
+Ab dekhein Python in 4 lines ko kaise chalayega:
+
+1. Pehli Line:
+
+python
+print("\n=== Bill Summary ===")
+Use code with caution.
+• \n ka matlab hai "New Line" (Nayi line): Yeh screen par aik khali line chhor deta hai taake bill upar wali likhai se chipak na jaye.
+• Baqi === Bill Summary === bilkul waisa hi screen par likha hua aa jayega.
+
+2. Dusri, Teesri aur Chauthi Line:
+
+python
+print(f"Actual Amount: {actual_amount:.2f}")
+print(f"Discount ({discount_percent}%): {discount:.2f}")
+print(f"Final Amount: {final_amount:.2f}")
+Use code with caution.
+In teeno lines mein 3 main cheezein hain:
+
+A) Shuru mein f kyun lagaya hai? (f"...")
+
+• Isay f-string kehte hain.
+• Jab aap quotes " " se pehle f lagate hain, toh Python ko pata chal jata hai ke is text ke andar hum koi variable ki value dikhana chahte hain.
+
+B) Darmiyan mein { } (Curly Brackets) kya kar rahe hain?
+
+• Brackets ke andar jo naam likha hota hai, Python uski asal value wahan rakh deta hai.
+• Maslan {discount_percent}% ki jagah Python 10% likh dega.
+
+C) Aakhir mein :.2f ka kya matlab hai?
+
+Paison mein aksar decimal (ishariya) ke baad 2 hindse (digits) hote hain (jaise 4500.00).
+• .2 ka matlab hai: ishariya (point) ke baad 2 digits dikhao.
+• f ka matlab hai: float (ishariya wala number).
+• Agar final_amount mein 4500 save hai, toh :.2f usay 4500.00 bana kar dikhayega.
+
+=== Bill Summary ===
+Actual Amount: 5000.00
+Discount (10%): 500.00
+Final Amount: 4500.00
+
+'''
