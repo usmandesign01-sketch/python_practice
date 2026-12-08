@@ -66,7 +66,6 @@ else:
 '''    
 
 # Day 3 — Final Challenge: Shopping Discount Calculator 🛒
-
 actual_amount = float(input("Enter your shopping amount: "))
 
 if actual_amount <= 0:
