@@ -65,3 +65,6 @@ else:
 
 '''    
 
+# Day 3 — Final Challenge: Shopping Discount Calculator 🛒
+
+user = int(input("Enter"))
