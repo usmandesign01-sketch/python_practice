@@ -65,7 +65,7 @@ else:
 
 '''
 
-'''
+
 # Day 3 — Final Challenge: Shopping Discount Calculator 🛒
 actual_amount = float(input("Enter your shopping amount: "))
 
@@ -80,14 +80,14 @@ else:
         discount_percent = 0
 
 
-discount = actual_amount * (discount_percent/100)
-final_amount = actual_amount - discount
+    discount = actual_amount * (discount_percent/100)
+    final_amount = actual_amount - discount
 
-print("\n=== Bill Summary ===")
-print(f"Actual Amount: {actual_amount:.2f}")
-print(f"Discount ({discount_percent}%): {discount:.2f}")
-print(f"Final Amount: {final_amount:.2f}")
-'''
+    print("\n=== Bill Summary ===")
+    print(f"Actual Amount: {actual_amount:.2f}")
+    print(f"Discount ({discount_percent}%): {discount:.2f}")
+    print(f"Final Amount: {final_amount:.2f}")
+
 
 # Code ko samajhne ke liye niche explanation di gayi hai:
 '''
