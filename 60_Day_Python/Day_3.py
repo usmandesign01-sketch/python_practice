@@ -1,0 +1,39 @@
+# marks = int(input("Enter marks out of 100: "))
+
+# if marks < 0 or  marks > 100:
+#     print("Invalid marks enter")
+#     print("please try again")
+#     print()
+
+
+
+# elif marks >= 90:
+#     print("Grade: A+")
+
+# elif marks >= 80:
+#     print("Grade: A")
+
+# elif marks >= 70:
+#     print("Grade: B")
+
+# elif marks >= 60:
+#     print("Grade: C")
+
+# else:
+#     print("Fail")
+
+    # ************************************************************************
+
+user = int(input("Enter Withdrawal Money: "))
+total_balance = 10000
+
+
+if user < 0 :
+    print("Invalid entry. plz enter corret amount")
+
+elif user > total_balance:
+    print("Insufficient balance")
+else:
+    print(f"Withdrawal successful: {total_balance - user}")
+
+    print(f"remaining-balance: {total_balance - user}")
