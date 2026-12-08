@@ -56,5 +56,5 @@ elif user_units <= 200:
     print(f"Electricity bill: {bill}")
 
 else:
-    bill = user_units * expensive_unit_rate
+    bill = 200 * general_unit_rate + (user_units - 200) * expensive_unit_rate
     print(f"Electricity bill: {bill}")
