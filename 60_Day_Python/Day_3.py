@@ -24,17 +24,37 @@
 
     # ************************************************************************
 
-user = int(input("Enter Withdrawal Money: "))
-total_balance = 10000
+# user = int(input("Enter Withdrawal Money: "))
+# total_balance = 10000
 
 
-if user <= 0 :
-    print("Invalid entry. plz enter corret amount")
+# if user <= 0 :
+#     print("Invalid entry. plz enter corret amount")
 
-elif user > total_balance:
-    print("Insufficient balance")
-    print(f"Your balance is {total_balance}")
+# elif user > total_balance:
+#     print("Insufficient balance")
+#     print(f"Your balance is {total_balance}")
+# else:
+#     print(f"Withdrawal successful: {total_balance - user}")
+
+#     print(f"remaining_balance: {total_balance - user}")
+
+# ************************************************************************
+
+# Electricity Bill Calculator
+
+user_units = int(input("Enter the number of units consumed: "))
+
+general_unit_rate = 19 # price for less than 200 units
+expensive_unit_rate = 38 # price for more than 200 units
+
+if user_units <= 0:
+    print("Invalid entry. Please enter a valid number of units.")
+
+elif user_units <= 200:
+    bill = user_units * general_unit_rate
+    print(f"Electricity bill: {bill}")
+
 else:
-    print(f"Withdrawal successful: {total_balance - user}")
-
-    print(f"remaining_balance: {total_balance - user}")
+    bill = user_units * expensive_unit_rate
+    print(f"Electricity bill: {bill}")
