@@ -28,12 +28,13 @@ user = int(input("Enter Withdrawal Money: "))
 total_balance = 10000
 
 
-if user < 0 :
+if user <= 0 :
     print("Invalid entry. plz enter corret amount")
 
 elif user > total_balance:
     print("Insufficient balance")
+    print(f"Your balance is {total_balance}")
 else:
     print(f"Withdrawal successful: {total_balance - user}")
 
-    print(f"remaining-balance: {total_balance - user}")
+    print(f"remaining_balance: {total_balance - user}")
