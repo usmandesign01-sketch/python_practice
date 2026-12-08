@@ -67,4 +67,23 @@ else:
 
 # Day 3 — Final Challenge: Shopping Discount Calculator 🛒
 
-user = int(input("Enter"))
+actual_amount = float(input("Enter your shopping amount: "))
+
+if actual_amount <= 0:
+    print("Invalid amount")
+else:
+    if actual_amount >= 10000:
+        discount_percent = 20
+    elif actual_amount >=5000:
+        discount_percent = 10
+    else:
+        discount_percent = 0
+
+
+discount = actual_amount * (discount_percent/100)
+final_amount = actual_amount - discount
+
+print("\n=== Bill Summary ===")
+print(f"Actual Amount: {actual_amount:.2f}")
+print(f"Discount ({discount_percent}%): {discount:.2f}")
+print(f"Final Amount: {final_amount:.2f}")
