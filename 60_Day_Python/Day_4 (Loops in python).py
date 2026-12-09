@@ -28,7 +28,7 @@ while ball <= 6:
 print("Over completed!")'''
 
 # ===================================================================================================
-
+'''
 # Concept: break and continue
 # break
 for i in range(11):
@@ -51,4 +51,48 @@ while ball < 6:
     if ball == 4:
         continue
     print(ball)
-print("The continue program ended!")
+print("The continue program ended!")'''
+
+# ===================================================================================================
+
+# Concept: Nested loop
+# Example: 1
+for over in range(1, 3):        # Outer loop: 2 overs (1 aur 2)
+    print(f"--- Over {over} ---")
+    for ball in range(1, 7):    # Inner loop: har over mein 6 balls
+        print(f"Ball {ball}")
+'''
+Step-by-Step Execution (Computer isay kaise chalata hai):
+
+1. Line 1 (for over in range(1, 3)):
+	• range(1, 3) ka matlab hai sirf do numbers: 1 aur 2.
+	• Sab se pehle over ki value 1 hoti hai.
+2. Line 2 (print(...)):
+	• Screen par likha aata hai: --- Over 1 ---
+3. Line 3 (for ball in range(1, 7)):
+	• Ab Python andar wale loop mein dakhil hota hai.
+	• Jab tak yeh andar wala loop 1 se lekar 6 tak poora nahi ho jata, Python wapas bahar (Line 1 par) nahi jayega!
+	• Toh Line 4 chalti hai aur print hota hai: Ball 1, Ball 2, Ball 3, Ball 4, Ball 5, Ball 6.
+4. Wapas Line 1 Par Jana:
+	• Jab Ball 6 khatam hoti hai, toh andar wala loop mukammal ho gaya.
+	• Ab Python wapas Line 1 par jata hai aur over ki agli value uthata hai, jo ke 2 hai.
+5. Line 2 & Line 3 Dobara:
+	• Screen par likha aata hai: --- Over 2 ---
+	• Phir andar wala loop dobara 1 se 6 tak chalta hai: Ball 1 se Ball 6 tak.
+6. End:
+	• range(1, 3) ke dono overs (1 aur 2) khatam ho gaye, is liye poora program ruk jata hai.
+Asal Rule Yaad Rakhein:
+Bahar wale loop ka 1 chakkar tab poora hota hai jab andar wala loop apne saare chakkar mukammal kar leta hai 
+(jaise 1 over tab poora hota hai jab 6 balls mukammal hoti hain).'''
+
+# Example: 2 (Multiplication Table)
+
+for table in range (2,6):
+    print(f"\n---Table {table} ---")
+
+    for number in range (1,11):
+        print(f"{table} * {number} = {table * number}")
+
+# ===================================================================================================
+
+# Day 4 — Final Practical Challenge (Putting It All Together)
