@@ -30,13 +30,21 @@ print("Over completed!")'''
 # ===================================================================================================
 
 # Concept: break and continue
-
+# break
 for i in range(11):
     if i == 4:
         break
     print(i)
 print("The break program ended!")
 
+# continue
+for i in range(11):
+    if i == 4:
+        continue
+    print(i)
+print("The continue program ended!")
+
+# continue (while loop ke zarye)
 ball = 0
 while ball < 6:
     ball+= 1
