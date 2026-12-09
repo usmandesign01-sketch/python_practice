@@ -37,12 +37,3 @@ for i in range(11):
     print(i)
 print("The break program ended!")
 
-ball = 1
-while ball <=6:
-    if ball == 4:
-        ball+= 1
-        continue
-    print(ball)
-    ball+= 1
-
-print("The continue program ended!")
