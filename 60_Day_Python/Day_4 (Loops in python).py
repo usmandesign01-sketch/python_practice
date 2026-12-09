@@ -37,3 +37,10 @@ for i in range(11):
     print(i)
 print("The break program ended!")
 
+ball = 0
+while ball < 6:
+    ball+= 1
+    if ball == 4:
+        continue
+    print(ball)
+print("The continue program ended!")
