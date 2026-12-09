@@ -57,10 +57,12 @@ print("The continue program ended!")'''
 
 # Concept: Nested loop
 # Example: 1
+'''
 for over in range(1, 3):        # Outer loop: 2 overs (1 aur 2)
     print(f"--- Over {over} ---")
     for ball in range(1, 7):    # Inner loop: har over mein 6 balls
         print(f"Ball {ball}")
+'''
 '''
 Step-by-Step Execution (Computer isay kaise chalata hai):
 
@@ -86,13 +88,27 @@ Bahar wale loop ka 1 chakkar tab poora hota hai jab andar wala loop apne saare c
 (jaise 1 over tab poora hota hai jab 6 balls mukammal hoti hain).'''
 
 # Example: 2 (Multiplication Table)
-
+'''
 for table in range (2,6):
     print(f"\n---Table {table} ---")
 
     for number in range (1,11):
         print(f"{table} * {number} = {table * number}")
-
+'''
 # ===================================================================================================
 
 # Day 4 — Final Practical Challenge (Putting It All Together)
+
+correct_pin = 1010
+attempts = 3
+
+while attempts > 0:
+    pin = int(input("Enter 4-Digit PIN: "))
+    if pin == correct_pin:
+        print("Access Granted! Welcome")
+        break
+    else:
+        attempts -= 1
+        print(f"\nWrong PIN {attempts} attempts left")
+    if attempts == 0:
+        print("Card Block")
