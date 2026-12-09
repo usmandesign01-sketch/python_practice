@@ -105,7 +105,7 @@ attempts = 3
 while attempts > 0:
     pin = int(input("Enter 4-Digit PIN: "))
     if pin == correct_pin:
-        print("Access Granted! Welcome")
+        print("\nAccess Granted! Welcome 😍")
         break
     else:
         attempts -= 1
