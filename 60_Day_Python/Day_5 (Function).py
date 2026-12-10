@@ -1,23 +1,25 @@
 # Function:
-'''      Function code ka ek chhota sa block hota hai jisko hum ek naam de dete hain. 
-        Jab bhi humein woh kaam karwana ho, humein poora code dobara likhne ki zaroorat 
-        nahi parti — hum bas us function ka naam le kar usay call kar lete hain.'''
+"""Function code ka ek chhota sa block hota hai jisko hum ek naam de dete hain.
+Jab bhi humein woh kaam karwana ho, humein poora code dobara likhne ki zaroorat
+nahi parti — hum bas us function ka naam le kar usay call kar lete hain."""
+
 
 def check_server():
-        print("Checking server status...")
-        print("Server is online and running!")
+    print("Checking server status...")
+    print("Server is online and running!")
+
 
 # check_server()
 
 # — Concept 2: Parameters & Arguments (Function ko Data Dena)
-'''
+"""
 def greet_student(name):          # 'name' ek Parameter hai
     print(f"Assalam-o-Alaikum {name}!")
 
 greet_student("Usman")            # "Usman" ek Argument hai
 greet_student("Ali")              # "Ali" doosra Argument hai
-'''
-'''
+"""
+"""
 def check_server_status(server_name, status):
         print(f"Server: {server_name}")
         print(f"Current Status: {status}")
@@ -25,7 +27,7 @@ def check_server_status(server_name, status):
 check_server_status("Auth-Server", "Online")
 check_server_status("Payment-Server", "Maintenance")
 check_server_status("Database-Server", "Offline")
-'''
+"""
 
 # def my_tax(bill):
 #         tax = bill * 0.12
@@ -34,7 +36,7 @@ check_server_status("Database-Server", "Offline")
 # total = 1000 + calculate_tax
 # print(f"Total bill including tax: {total}")
 
-
+"""
 def calculate_discount(price, discount_percent):
         discount = price * (discount_percent/100)
         final_price = price - discount
@@ -42,4 +44,44 @@ def calculate_discount(price, discount_percent):
 
 payable_amount = calculate_discount(1780, 20)
 print(f"Final Payable Amount: Rs. {payable_amount}")
+"""
+"""
+# Day 5 — Exercise 4 (Electricity Bill Function)
 
+def calculate_electricity_bill(units):
+    general_unit_rate = 19
+    expensive_unit_rate = 38
+
+    if units <= 0:
+        return "Invalid entry. Please enter a valid number of units."
+    elif units <= 200:
+        bill = units * general_unit_rate
+    else:
+        bill = (200 * general_unit_rate) + ((units - 200) * expensive_unit_rate)
+
+    return bill
+
+# --- Function ke BAHAR (bina kisi space ke left side se shuru) ---
+units_consumed = int(input("Enter the number of units consumed: "))
+total_bill = calculate_electricity_bill(units_consumed)
+print(f"Total Electricity Bill: {total_bill}")
+"""
+
+# def check_even_odd_number(number):
+#         if number % 2 == 0:
+#                 return "Even"
+#         else:
+#                 return "Odd"
+#         return number
+# user = int(input("Enter a number: "))
+# result = check_even_odd_number(user)
+# print(result)
+
+
+def calculate_tax(amount, tax=0.10):
+    tax = amount * tax
+    return tax
+
+
+print(f"Total bill including default tax: {1000 + calculate_tax(1000)}")
+print(f"Total bill including tax: {1000 + calculate_tax(1000, 0.15)}")
