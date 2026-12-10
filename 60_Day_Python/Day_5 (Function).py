@@ -17,7 +17,7 @@ def greet_student(name):          # 'name' ek Parameter hai
 greet_student("Usman")            # "Usman" ek Argument hai
 greet_student("Ali")              # "Ali" doosra Argument hai
 '''
-
+'''
 def check_server_status(server_name, status):
         print(f"Server: {server_name}")
         print(f"Current Status: {status}")
@@ -25,3 +25,21 @@ def check_server_status(server_name, status):
 check_server_status("Auth-Server", "Online")
 check_server_status("Payment-Server", "Maintenance")
 check_server_status("Database-Server", "Offline")
+'''
+
+# def my_tax(bill):
+#         tax = bill * 0.12
+#         return tax
+# calculate_tax = my_tax(1000)
+# total = 1000 + calculate_tax
+# print(f"Total bill including tax: {total}")
+
+
+def calculate_discount(price, discount_percent):
+        discount = price * (discount_percent/100)
+        final_price = price - discount
+        return final_price
+
+payable_amount = calculate_discount(1780, 20)
+print(f"Final Payable Amount: Rs. {payable_amount}")
+
