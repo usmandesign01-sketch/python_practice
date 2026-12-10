@@ -96,13 +96,21 @@ for table in range (2,6):
         print(f"{table} * {number} = {table * number}")
 '''
 
-# print the elements of the following list using a loop
+# print the elements of the following list using a for_loop
 
 num = [1,2,3,45,67,87,54,33,81,91,100]
 for x in num:
     print(x)
+print("for_loop ended!")
+# print the elements of the following list using a for_loop
 
+var = 0
+num = [1,2,3,45,67,87,54,33,81,91,100]
+while var < len(num):
+    print(f"{num[var]}")
+    var += 1
 
+print("while_loop ended!")
 
 
 # ===================================================================================================
