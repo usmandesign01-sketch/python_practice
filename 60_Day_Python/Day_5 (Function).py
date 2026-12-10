@@ -89,4 +89,5 @@ print(f"Total bill including tax: {1000 + calculate_tax(1000, 0.15)}")
 
 # easy task for calculating the sum of two numbers using function
 def calculate_sum(num1, num2):
-    return num1 + num2
+    print(num1 + num2)
+calculate_sum(10, 20)
