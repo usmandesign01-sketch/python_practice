@@ -95,10 +95,20 @@ for table in range (2,6):
     for number in range (1,11):
         print(f"{table} * {number} = {table * number}")
 '''
+
+# print the elements of the following list using a loop
+
+num = [1,2,3,45,67,87,54,33,81,91,100]
+for x in num:
+    print(x)
+
+
+
+
 # ===================================================================================================
 
 # Day 4 — Final Practical Challenge (Putting It All Together)
-
+'''
 correct_pin = 1010
 attempts = 3
 
@@ -112,3 +122,4 @@ while attempts > 0:
         print(f"\nWrong PIN {attempts} attempts left")
     if attempts == 0:
         print("Card Block")
+'''        
