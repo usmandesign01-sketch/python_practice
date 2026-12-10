@@ -112,11 +112,21 @@ while var < len(num):
 
 print("while_loop ended!")'''
 
-index = 0
-num = [1,2,3,45,67,87,54,33,81,91,100]
-while index < len(num):
-    print(num[index])
-    index += 1
+# index = 0
+# num = [1,2,3,45,67,87,54,33,81,91,100]
+# while index < len(num):
+#     print(num[index])
+#     index += 1
+
+# search for a number x in this tuple:
+user = int(input("Enter a Roll Number: "))
+num = (1,2,3,45,67,87,54,33,81,91,100)
+for x in num:
+    if user == x:
+        print(f"Found {x} at index {num.index(x)}")
+        break
+else:
+    print("Not found")
 
 # ===================================================================================================
 
