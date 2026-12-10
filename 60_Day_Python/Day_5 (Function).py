@@ -77,7 +77,7 @@ print(f"Total Electricity Bill: {total_bill}")
 # result = check_even_odd_number(user)
 # print(result)
 
-
+'''
 def calculate_tax(amount, tax=0.10):
     tax = amount * tax
     return tax
@@ -85,3 +85,8 @@ def calculate_tax(amount, tax=0.10):
 
 print(f"Total bill including default tax: {1000 + calculate_tax(1000)}")
 print(f"Total bill including tax: {1000 + calculate_tax(1000, 0.15)}")
+'''
+
+# easy task for calculating the sum of two numbers using function
+def calculate_sum(num1, num2):
+    return num1 + num2
