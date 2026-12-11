@@ -124,6 +124,7 @@ def kwarg(**info):
     return info
 print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
 
+'''
 # arg and kwarg together
 
 def my_info(name, *skill, **detail):
@@ -132,4 +133,16 @@ def my_info(name, *skill, **detail):
     print("Details:", detail)
 
     
-my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)
+my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)'''
+
+# lambda
+
+# normal function
+
+def square(x):
+    return x*x
+print(square(11))
+
+# now with lambda
+square = lambda x: x*x
+print(square(11))
