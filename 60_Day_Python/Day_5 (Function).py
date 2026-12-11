@@ -117,6 +117,9 @@ def total(*numbers):
     return sum(numbers)
 print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
 
+# arg tub use hota hai jub hamein pata nahi hota ke user kitne input dalei gha
+# arg value ko tuple mai save karta hai
+
 def kwarg(**info):
     return info
 print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
