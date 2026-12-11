@@ -123,3 +123,13 @@ print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
 def kwarg(**info):
     return info
 print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
+
+# arg and kwarg together
+
+def my_info(name, *skill, **detail):
+    print("Name:" , name)
+    print("Skill:", skill)
+    print("Details:", detail)
+
+    
+my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)
