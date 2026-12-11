@@ -135,6 +135,7 @@ def my_info(name, *skill, **detail):
     
 my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)'''
 
+'''
 # lambda
 
 # normal function
@@ -146,3 +147,13 @@ print(square(11))
 # now with lambda
 square = lambda x: x*x
 print(square(11))
+'''
+
+# farmula : lambda input : output
+
+# lambda likho, phir input ka naam, phir: phir kya return karna hai.
+
+# test
+
+multiply = lambda x,y:x*y
+print(multiply(4,5))
