@@ -112,3 +112,7 @@ print(f"{table} * {number} = {table * number}")
 
 # args and *kwargs:
 #                   When you don't know how many inputs will come:
+
+def total(*numbers):
+    return sum(numbers)
+print(total(12,22,221,234,54,56,65,43,3,3,354))
