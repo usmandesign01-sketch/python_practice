@@ -115,4 +115,4 @@ print(f"{table} * {number} = {table * number}")
 
 def total(*numbers):
     return sum(numbers)
-print(total(12,22,221,234,54,56,65,43,3,3,354))
+print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
