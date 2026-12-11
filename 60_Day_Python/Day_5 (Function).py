@@ -110,4 +110,5 @@ def table(number):
 print(f"{table} * {number} = {table * number}")
 '''
 
-# args and *kwargs
+# args and *kwargs:
+#                   When you don't know how many inputs will come:
