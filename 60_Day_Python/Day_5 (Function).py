@@ -2,16 +2,22 @@
 """Function code ka ek chhota sa block hota hai jisko hum ek naam de dete hain.
 Jab bhi humein woh kaam karwana ho, humein poora code dobara likhne ki zaroorat
 nahi parti — hum bas us function ka naam le kar usay call kar lete hain."""
-
+'''
 def say_hello():
     print("Hello")
 say_hello() # call it
 say_hello()
+'''
+# Function with input (Parameter)
 
+def hi(name):
+    print("Hello")
+hi("Usman")
+'''
 def check_server():
     print("Checking server status...")
     print("Server is online and running!")
-
+'''
 
 # check_server()
 
@@ -95,10 +101,11 @@ print(f"Total bill including tax: {1000 + calculate_tax(1000, 0.15)}")
 # def calculate_sum(num1, num2):
 #     print(num1 + num2)
 # calculate_sum(10, 20)
-
+'''
 def table(number):
     for table in range (2,6):
         print(f"\n---Table {table} ---")
 
     for number in range (1,11):
 print(f"{table} * {number} = {table * number}")
+'''
