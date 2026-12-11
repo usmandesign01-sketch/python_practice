@@ -116,3 +116,7 @@ print(f"{table} * {number} = {table * number}")
 def total(*numbers):
     return sum(numbers)
 print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
+
+def kwarg(**info):
+    return info
+print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
