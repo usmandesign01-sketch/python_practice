@@ -174,3 +174,10 @@ def ping_servers(*servers):
 
 ping_servers("Web-Server", "DB-Server")
 ping_servers("Auth-Server", "Cache-Server", "Mail-Server", "Backup-Server")
+
+def create_user_profile(**user_info):
+    for key, value in user_info.items():
+        print(f"{key} -> {value}")
+
+create_user_profile(name="Usman", goal="DevOps")
+create_user_profile(name="Ahmed", age=21, city="Lahore", skill="Python")
