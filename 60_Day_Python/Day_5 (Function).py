@@ -113,16 +113,26 @@ print(f"{table} * {number} = {table * number}")
 # args and *kwargs:
 #                   When you don't know how many inputs will come:
 
-def total(*numbers):
-    return sum(numbers)
-print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
+# def total(*numbers):
+#     return sum(numbers)
+# print("The sum of numbers: ",total(12,22,221,234,54,56,65,43,3,3,354))
 
 # arg tub use hota hai jub hamein pata nahi hota ke user kitne input dalei gha
 # arg value ko tuple mai save karta hai
 
+# Daily life example(Super Store)
+
+def total(*prices):
+    total = 0
+    for x in prices:
+        total += x
+    return total
+print(f"Total_Bill: {total(4999,450,43,75555,443)}")
+'''
 def kwarg(**info):
     return info
 print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
+'''
 
 '''
 # arg and kwarg together
@@ -155,5 +165,5 @@ print(square(11))
 
 # test
 
-multiply = lambda x,y:x*y
-print(multiply(4,5))
+# multiply = lambda x,y:x*y
+# print(multiply(4,5))
