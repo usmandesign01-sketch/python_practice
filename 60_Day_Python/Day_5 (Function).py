@@ -167,3 +167,10 @@ print(square(11))
 
 # multiply = lambda x,y:x*y
 # print(multiply(4,5))
+
+def ping_servers(*servers):
+    for server in servers:
+        print(f"Pinging {server}... Status: OK")
+
+ping_servers(("Web-Server", "DB-Server"))
+ping_servers("Auth-Server", "Cache-Server", "Mail-Server", "Backup-Server")
