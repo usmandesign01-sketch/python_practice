@@ -193,8 +193,8 @@ create_user_profile(name="Ahmed", age=21, city="Lahore", skill="Python")
 """
 # ========================================================================================================
 
+'''
 # Functions Chapter — Last Concept: Recursion
-
 
 def factorial(n):
     if n == 0:
@@ -204,3 +204,24 @@ def factorial(n):
 
 
 print(factorial(5))
+'''
+
+# ========================================================================================================
+
+# Variable Scope (Local vs Global)
+
+# city = "mingora" # out of def function
+# def my_details():
+#     name = "usman khan"
+#     age = 19
+#     print(f"Name: {name}, Age: {age}, City: {city}")
+# my_details()
+# my_details(age) #Error: age is not defined in this scope
+
+country = "Pakistan"
+
+def show_info():
+    hobby = "coding"
+    print(f"{country}, {hobby}")
+show_info()
+
