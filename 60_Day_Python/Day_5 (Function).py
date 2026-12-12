@@ -2,22 +2,26 @@
 """Function code ka ek chhota sa block hota hai jisko hum ek naam de dete hain.
 Jab bhi humein woh kaam karwana ho, humein poora code dobara likhne ki zaroorat
 nahi parti — hum bas us function ka naam le kar usay call kar lete hain."""
-'''
+
+"""
 def say_hello():
     print("Hello")
 say_hello() # call it
 say_hello()
-'''
+"""
 # Function with input (Parameter)
+
 
 def hi(name):
     print("Hello")
+
+
 hi("Usman")
-'''
+"""
 def check_server():
     print("Checking server status...")
     print("Server is online and running!")
-'''
+"""
 
 # check_server()
 
@@ -87,7 +91,7 @@ print(f"Total Electricity Bill: {total_bill}")
 # result = check_even_odd_number(user)
 # print(result)
 
-'''
+"""
 def calculate_tax(amount, tax=0.10):
     tax = amount * tax
     return tax
@@ -95,20 +99,20 @@ def calculate_tax(amount, tax=0.10):
 
 print(f"Total bill including default tax: {1000 + calculate_tax(1000)}")
 print(f"Total bill including tax: {1000 + calculate_tax(1000, 0.15)}")
-'''
+"""
 
 # easy task for calculating the sum of two numbers using function
 # def calculate_sum(num1, num2):
 #     print(num1 + num2)
 # calculate_sum(10, 20)
-'''
+"""
 def table(number):
     for table in range (2,6):
         print(f"\n---Table {table} ---")
 
     for number in range (1,11):
 print(f"{table} * {number} = {table * number}")
-'''
+"""
 
 # args and *kwargs:
 #                   When you don't know how many inputs will come:
@@ -122,19 +126,22 @@ print(f"{table} * {number} = {table * number}")
 
 # Daily life example(Super Store)
 
+
 def total(*prices):
     total = 0
     for x in prices:
         total += x
     return total
+
+
 print(f"Total_Bill: {total(4999,450,43,75555,443)}")
-'''
+"""
 def kwarg(**info):
     return info
 print(kwarg(name = "Usman Khan", age = 19, language = "Python"))
-'''
+"""
 
-'''
+"""
 # arg and kwarg together
 
 def my_info(name, *skill, **detail):
@@ -143,9 +150,9 @@ def my_info(name, *skill, **detail):
     print("Details:", detail)
 
     
-my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)'''
+my_info("Usman", "Python", "DIT", "Typing speed 40+wpm", age = 20)"""
 
-'''
+"""
 # lambda
 
 # normal function
@@ -157,7 +164,7 @@ print(square(11))
 # now with lambda
 square = lambda x: x*x
 print(square(11))
-'''
+"""
 
 # farmula : lambda input : output
 
@@ -168,6 +175,8 @@ print(square(11))
 # multiply = lambda x,y:x*y
 # print(multiply(4,5))
 
+# ========================================================================================================
+"""
 def ping_servers(*servers):
     for server in servers:
         print(f"Pinging {server}... Status: OK")
@@ -181,3 +190,17 @@ def create_user_profile(**user_info):
 
 create_user_profile(name="Usman", goal="DevOps")
 create_user_profile(name="Ahmed", age=21, city="Lahore", skill="Python")
+"""
+# ========================================================================================================
+
+# Functions Chapter — Last Concept: Recursion
+
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+
+print(factorial(5))
