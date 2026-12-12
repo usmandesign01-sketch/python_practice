@@ -172,5 +172,5 @@ def ping_servers(*servers):
     for server in servers:
         print(f"Pinging {server}... Status: OK")
 
-ping_servers(("Web-Server", "DB-Server"))
+ping_servers("Web-Server", "DB-Server")
 ping_servers("Auth-Server", "Cache-Server", "Mail-Server", "Backup-Server")
