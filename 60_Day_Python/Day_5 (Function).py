@@ -218,10 +218,19 @@ print(factorial(5))
 # my_details()
 # my_details(age) #Error: age is not defined in this scope
 
-country = "Pakistan"
-
+country = "Pakistan" #global variable
 def show_info():
     hobby = "coding"
     print(f"{country}, {hobby}")
 show_info()
 
+# ========================================================================================================
+
+# Concept 2 -> returning multiple values
+
+def get_min_max(numbers):
+    return min(numbers), max(numbers)
+
+lowest, highest = get_min_max([34,343,34,34,34,34,3,454643,34,1])
+print(f"Highest number: {highest}")
+print(f"Lowest number: {lowest}")
