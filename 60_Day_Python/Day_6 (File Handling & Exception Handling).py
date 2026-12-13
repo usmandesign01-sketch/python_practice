@@ -33,7 +33,7 @@ except ValueError:
 # =============================================================================
 # Step: Ek try Ke Saath Do Errors Handle Karna (ZeroDivisionError + ValueError)
 # =============================================================================
-
+'''
 try:
     a = int(input("Enter first number: "))
     b = int(input("Enter second number: "))
@@ -43,3 +43,17 @@ except ValueError:
     print("Invalid Input! Please enter a number")
 except ZeroDivisionError:
     print("Error: Division by zero is not allowed.")
+'''
+
+servers = {
+    101: "Web-Server",
+    102: "Database-Server",
+    103: "Backup-Server"
+}
+try:
+    server_id = int(input("Enter server ID: "))
+    print(f"Server Name: {servers[server_id]}")
+except KeyError:
+    print("Error: Server not found.")
+except ValueError:
+    print("Invalid Input! Please enter a valid server ID.")
