@@ -5,3 +5,7 @@ with open("example.txt", "w") as file:
 
 with open("example.txt", "a") as file:
     file.write("\nWelcome to day 6 of Python programming.")
+
+with open("example.txt", "r") as file:
+    content = file.read()
+    print(content)
