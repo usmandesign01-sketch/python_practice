@@ -1,3 +1,7 @@
+# =============================================================================
+# 1. File Handling — Creating, Writing ("w"), Appending ("a") & Reading ("r")
+# =============================================================================
+
 # Part 1: File Handling — Concept 1: Creating & Writing to a File (with open(...))
 '''
 with open("example.txt", "w") as file:
@@ -10,9 +14,8 @@ with open("example.txt", "r") as file:
     content = file.read()
     print(content)
 '''
-# =============================================================================
+
 # small test
-# =============================================================================
 '''
 with open ("example.txt", "a") as file:
     file.write("\nI am learning File Handling in Python.")
@@ -20,9 +23,12 @@ with open ("example.txt", "r") as file:
     content = file.read()
     print(content)
 '''
+
 # =============================================================================
+# 2. Exception Handling — Basic try & except (ValueError)
+# =============================================================================
+
 # Part B: Exception Handling (try, except, else, finally) — Bilkul Zero Se
-# =============================================================================
 '''
 try:
     num = int(input("Enter a number: "))
@@ -30,9 +36,12 @@ try:
 except ValueError:
     print("Invalid Input! Please enter a number")
 '''
+
 # =============================================================================
+# 3. Multiple Exceptions — Handling Two Errors (ZeroDivisionError & KeyError)
+# =============================================================================
+
 # Step: Ek try Ke Saath Do Errors Handle Karna (ZeroDivisionError + ValueError)
-# =============================================================================
 '''
 try:
     a = int(input("Enter first number: "))
@@ -44,6 +53,8 @@ except ValueError:
 except ZeroDivisionError:
     print("Error: Division by zero is not allowed.")
 '''
+
+# Server Inventory Lookup (KeyError + ValueError)
 '''
 servers = {
     101: "Web-Server",
@@ -60,9 +71,10 @@ except ValueError:
 '''
 
 # =============================================================================
-# Last Concept: else aur finally in Exception Handling
+# 4. Complete Control Flow — else & finally Blocks
 # =============================================================================
 
+# Last Concept: else aur finally in Exception Handling
 try:
     num = int(input("Enter a number: "))
     result = 100 / num
@@ -75,7 +87,9 @@ else:
 finally:
     print("Program execution completed.")      # Yeh har haal mein chalega!
 
-# *****************************************************************************
+# =============================================================================
+# 5. Final Mini-Project — Safe Log Reader (File Handling + Exception Handling)
+# =============================================================================
 
 try:
     filename = input("Enter file name to read: ")
@@ -87,5 +101,3 @@ else:
     print(content)
 finally:
     print("program finished")
-
-        
