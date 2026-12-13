@@ -23,9 +23,23 @@ with open ("example.txt", "r") as file:
 # =============================================================================
 # Part B: Exception Handling (try, except, else, finally) — Bilkul Zero Se
 # =============================================================================
-
+'''
 try:
     num = int(input("Enter a number: "))
     print(f"Your number {num}")
 except ValueError:
     print("Invalid Input! Please enter a number")
+'''
+# =============================================================================
+# Step: Ek try Ke Saath Do Errors Handle Karna (ZeroDivisionError + ValueError)
+# =============================================================================
+
+try:
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+    result = a/b
+    print(f"Result: {result}")
+except ValueError:
+    print("Invalid Input! Please enter a number")
+except ZeroDivisionError:
+    print("Error: Division by zero is not allowed.")
