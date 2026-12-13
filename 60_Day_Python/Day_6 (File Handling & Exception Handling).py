@@ -19,3 +19,7 @@ with open ("example.txt", "a") as file:
 with open ("example.txt", "r") as file:
     content = file.read()
     print(content)
+
+# =============================================================================
+# Part B: Exception Handling (try, except, else, finally) — Bilkul Zero Se
+# =============================================================================
