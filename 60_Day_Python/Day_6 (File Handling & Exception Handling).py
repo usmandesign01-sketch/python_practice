@@ -9,3 +9,13 @@ with open("example.txt", "a") as file:
 with open("example.txt", "r") as file:
     content = file.read()
     print(content)
+
+# =============================================================================
+# small test
+# =============================================================================
+
+with open ("example.txt", "a") as file:
+    file.write("\nI am learning File Handling in Python.")
+with open ("example.txt", "r") as file:
+    content = file.read()
+    print(content)
