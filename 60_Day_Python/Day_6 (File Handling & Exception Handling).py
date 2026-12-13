@@ -44,7 +44,7 @@ except ValueError:
 except ZeroDivisionError:
     print("Error: Division by zero is not allowed.")
 '''
-
+'''
 servers = {
     101: "Web-Server",
     102: "Database-Server",
@@ -57,3 +57,35 @@ except KeyError:
     print("Error: Server not found.")
 except ValueError:
     print("Invalid Input! Please enter a valid server ID.")
+'''
+
+# =============================================================================
+# Last Concept: else aur finally in Exception Handling
+# =============================================================================
+
+try:
+    num = int(input("Enter a number: "))
+    result = 100 / num
+except ValueError:
+    print("Sirf numbers enter karein!")
+except ZeroDivisionError:
+    print("Zero se divide nahi ho sakta!")
+else:
+    print(f"Success! Answer is: {result}")    # Sirf tab chalega jab koi error na ho
+finally:
+    print("Program execution completed.")      # Yeh har haal mein chalega!
+
+# *****************************************************************************
+
+try:
+    filename = input("Enter file name to read: ")
+    with open(filename, "r") as file:
+        content = file.read()
+except FileNotFoundError:
+    print("File nahi mili! Naam dobara check karein.")
+else:
+    print(content)
+finally:
+    print("program finished")
+
+        
