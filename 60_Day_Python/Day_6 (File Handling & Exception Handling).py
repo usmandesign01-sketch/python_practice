@@ -1,5 +1,5 @@
 # Part 1: File Handling — Concept 1: Creating & Writing to a File (with open(...))
-
+'''
 with open("example.txt", "w") as file:
     file.write("Hello, World!")
 
@@ -9,17 +9,23 @@ with open("example.txt", "a") as file:
 with open("example.txt", "r") as file:
     content = file.read()
     print(content)
-
+'''
 # =============================================================================
 # small test
 # =============================================================================
-
+'''
 with open ("example.txt", "a") as file:
     file.write("\nI am learning File Handling in Python.")
 with open ("example.txt", "r") as file:
     content = file.read()
     print(content)
-
+'''
 # =============================================================================
 # Part B: Exception Handling (try, except, else, finally) — Bilkul Zero Se
 # =============================================================================
+
+try:
+    num = int(input("Enter a number: "))
+    print(f"Your number {num}")
+except ValueError:
+    print("Invalid Input! Please enter a number")
