@@ -1,112 +1,92 @@
-# Exercise 1 — Personal information
+# =============================================================================
+# Day 1 — Python Fundamentals, Operators & Conditional Logic
+# =============================================================================
 
-# User se name, age aur city input lo. Teeno print karo.
-
-
+# -----------------------------------------------------------------------------
+# Exercise 1: Personal Information
+# -----------------------------------------------------------------------------
 name = input("Enter your name: ")
 age = int(input("Enter your age: "))
 city = input("Enter your city: ")
 
-print("Name:", name)
-print("Age:", age)
-print("City:", city)
+print("\n--- User Profile ---")
+print(f"Name : {name}")
+print(f"Age  : {age}")
+print(f"City : {city}")
 
-# ********************************************************************************************************************
+# -----------------------------------------------------------------------------
+# Exercise 2: Basic Calculator
+# -----------------------------------------------------------------------------
+print("\n--- Basic Calculator ---")
+num_1 = int(input("Enter 1st number: "))
+num_2 = int(input("Enter 2nd number: "))
 
-# Exercise 2 — Calculator
-# Do numbers input lo aur unka addition, subtraction, multiplication aur division print karo.
-
-num_1 = int(input("Enter 1st Number: "))
-num_2 = int(input("Enter 2nd Number: "))
-
-
-
-print(f"Addition {num_1 + num_2}")
-print(f"subtraction {num_1 - num_2}")
-print(f"Multiplication {num_1 * num_2}")
+print(f"Addition       : {num_1 + num_2}")
+print(f"Subtraction    : {num_1 - num_2}")
+print(f"Multiplication : {num_1 * num_2}")
 
 if num_2 != 0:
-    print(f"Division {num_1 / num_2}")
+    print(f"Division       : {num_1 / num_2:.2f}")
 else:
-    print("Division by zero is not possible")
+    print("Division       : Cannot divide by zero")
 
-
-# ********************************************************************************************************************
-
-# Exercise 3 — Even or odd
-# User se number lo. Check karo ke number even hai ya odd. % operator use karo.
-
+# -----------------------------------------------------------------------------
+# Exercise 3: Even or Odd Checker
+# -----------------------------------------------------------------------------
+print("\n--- Even or Odd Checker ---")
 num = int(input("Enter a number: "))
 
 if num == 0:
-    print("You enter 0")
-
+    print("Result: You entered 0")
 elif num % 2 == 0:
-    print("The number is Even")
-
+    print(f"Result: {num} is an Even number")
 else:
-    print("The number is Odd")
+    print(f"Result: {num} is an Odd number")
 
-# ********************************************************************************************************************
-
-# Exercise 4 — Grade calculator
-# Marks input lo aur if-elif-else se grade calculate karo.
-
-marks = int(input("Enter your F.Sc marks: "))
+# -----------------------------------------------------------------------------
+# Exercise 4: F.Sc Grade Calculator
+# -----------------------------------------------------------------------------
+print("\n--- F.Sc Grade Calculator ---")
+marks = int(input("Enter your F.Sc marks (0 - 1200): "))
 
 if marks < 0 or marks > 1200:
-    print("Invalid marks")
-
+    print("Error: Invalid marks entered.")
 else:
     percentage = (marks * 100) / 1200
 
     if percentage >= 96:
-        print("Grade: A++")
+        grade = "A++"
     elif percentage >= 91:
-        print("Grade: A+")
+        grade = "A+"
     elif percentage >= 86:
-        print("Grade: A")
+        grade = "A"
     elif percentage >= 81:
-        print("Grade: B++")
+        grade = "B++"
     elif percentage >= 76:
-        print("Grade: B+")
+        grade = "B+"
     elif percentage >= 71:
-        print("Grade: B")
+        grade = "B"
     elif percentage >= 66:
-        print("Grade: C")
+        grade = "C"
     else:
-        print("Fail")
+        grade = "Fail"
 
-    print(f"Percentage: {percentage:.2f}%")
+    print(f"Percentage : {percentage:.2f}%")
+    print(f"Grade      : {grade}")
 
+# -----------------------------------------------------------------------------
+# Exercise 5: Age Eligibility Categorizer
+# -----------------------------------------------------------------------------
+print("\n--- Age Eligibility Checker ---")
+user_age = int(input("Enter your age: "))
 
-
-# ********************************************************************************************************************
-
-# Exercise 5 — Age eligibility
-# Challenge
-
-# Age input lo:
-# - Below 13: Child
-# - 13–19: Teenager
-# - 20–59: Adult
-# - 60 or above: Senior citizen
-
-
-
-age = int(input("Enter your age: "))
-
-if age < 0:
-    print("Invalid age")
-
-elif age < 13:
-    print("Child")
-
-elif age <=19:
-    print("Teenager")
-
-elif age <= 59:
-    print("Adult")
-
+if user_age < 0:
+    print("Error: Invalid age.")
+elif user_age < 13:
+    print("Category: Child")
+elif user_age <= 19:
+    print("Category: Teenager")
+elif user_age <= 59:
+    print("Category: Adult")
 else:
-    print("Senior Citizen")
+    print("Category: Senior Citizen")
