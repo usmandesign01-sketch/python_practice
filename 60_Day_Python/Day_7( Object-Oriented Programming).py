@@ -9,10 +9,10 @@ class Car():
     color = "white"
     model = 1998
 my_car = Car()
-print("Model of Car",my_car.model, "color of car",my_car.color)
+print("Model:",my_car.model, "|" ,"color:",my_car.color)
 
 class student():
     name = "Usman"
     course = "Python"
 s1 = student()
-print(s1.name)
+print("Name:", s1.name, "|" ,"Course:", s1.course)
