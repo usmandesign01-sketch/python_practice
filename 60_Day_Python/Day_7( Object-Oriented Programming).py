@@ -1,30 +1,48 @@
-# ==================
-# Object-Oriented Programming (Part 1: class aur object)
-# ==================
+# =============================================================================
+# Day 8 — Object-Oriented Programming (Part 1: Class, Object & __init__)
+# =============================================================================
+"""
+Key Concepts Covered:
+1. Class    : A blueprint or template for creating objects (written with Capital letter).
+2. Object   : An actual instance created from a class blueprint.
+3. __init__ : A special constructor method that runs automatically when an object is created.
+4. self     : Refers to the current object being created or accessed.
+"""
 
-# What is class? A class is a blue print for actual work
-# ojbect : The use of that actuall blueprint of class
-
-class Car():
-    color = "white"
+# -----------------------------------------------------------------------------
+# 1. Basic Class & Object (Fixed Attributes)
+# -----------------------------------------------------------------------------
+class Car:
+    color = "White"
     model = 1998
-my_car = Car()
-print("Model:",my_car.model, "|" ,"color:",my_car.color)
 
-class student():
+
+my_car = Car()
+print("Model:", my_car.model, "|", "Color:", my_car.color)
+
+
+# Example 1: Student Class (Basic)
+class BasicStudent:
     name = "Usman"
     course = "Python"
-s1 = student()
-print("Name:", s1.name, "|" ,"Course:", s1.course)
 
+
+s_basic = BasicStudent()
+print("Name:", s_basic.name, "|", "Course:", s_basic.course)
+
+# -----------------------------------------------------------------------------
+# 2. The __init__ Constructor (Giving Each Object Its Own Data)
+# -----------------------------------------------------------------------------
 class Student:
     def __init__(self, name, course):
         self.name = name
         self.course = course
 
-# --- Class ke BAHAR (bina kisi space ke) ---
+
+# --- Objects created OUTSIDE the class (no indentation) ---
 s1 = Student("Usman", "Python")
 s2 = Student("Ali", "C++")
 
-print(s1.name, s1.course)
-print(s2.name, s2.course)
+print("\n--- Student Records ---")
+print(f"Student 1: {s1.name} | Course: {s1.course}")
+print(f"Student 2: {s2.name} | Course: {s2.course}")
