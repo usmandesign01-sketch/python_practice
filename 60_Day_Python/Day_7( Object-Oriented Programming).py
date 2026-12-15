@@ -10,3 +10,9 @@ class Car():
     model = 1998
 my_car = Car()
 print("Model of Car",my_car.model, "color of car",my_car.color)
+
+class student():
+    name = "Usman"
+    course = "Python"
+s1 = student()
+print(s1.name)
