@@ -16,3 +16,15 @@ class student():
     course = "Python"
 s1 = student()
 print("Name:", s1.name, "|" ,"Course:", s1.course)
+
+class Student:
+    def __init__(self, name, course):
+        self.name = name
+        self.course = course
+
+# --- Class ke BAHAR (bina kisi space ke) ---
+s1 = Student("Usman", "Python")
+s2 = Student("Ali", "C++")
+
+print(s1.name, s1.course)
+print(s2.name, s2.course)
