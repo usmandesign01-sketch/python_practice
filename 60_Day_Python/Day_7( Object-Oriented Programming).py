@@ -50,3 +50,11 @@ print(f"Student 2: {s2.name} | Course: {s2.course}")
 # -----------------------------------------------------------------------------
 # 3. Encapsulation
 # -----------------------------------------------------------------------------
+# Matlab data ko chupa do, bahar se koi seedha change na kar sake. Like ATM hide our money, you can only out money through key
+
+class Bank:
+    def __init__(self):
+        self.__balance = 1000 # __ lagane se private ho gaya
+
+        def show_balance(self):
+            return self.__balance
