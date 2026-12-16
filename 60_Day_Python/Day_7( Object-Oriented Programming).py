@@ -46,3 +46,7 @@ s2 = Student("Ali", "C++")
 print("\n--- Student Records ---")
 print(f"Student 1: {s1.name} | Course: {s1.course}")
 print(f"Student 2: {s2.name} | Course: {s2.course}")
+
+# -----------------------------------------------------------------------------
+# 3. Encapsulation
+# -----------------------------------------------------------------------------
