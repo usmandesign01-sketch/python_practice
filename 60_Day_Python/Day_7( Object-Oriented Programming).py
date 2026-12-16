@@ -17,8 +17,20 @@ class Car:
     model = 1998
 
 
-my_car = Car()
-print("Model:", my_car.model, "|", "Color:", my_car.color)
+# my_car = Car()
+# print("Model:", my_car.model, "|", "Color:", my_car.color)
+
+class House_Map:
+    basement = "Yes"
+    room = 10
+    kitchen = 2
+    bathroom = 3
+
+usman_house = House_Map()
+osama_house = House_Map()
+
+print(f"\nUsman House\nBasement: {usman_house.basement} | room: {usman_house.room} | kitchen: {usman_house.kitchen} | bathroom: {usman_house.bathroom}")
+print(f"\nOsama House\nBasement: {osama_house.basement} | room: {osama_house.room} | kitchen: {osama_house.kitchen} | bathroom: {osama_house.bathroom}")
 
 
 # Example 1: Student Class (Basic)
@@ -27,8 +39,8 @@ class BasicStudent:
     course = "Python"
 
 
-s_basic = BasicStudent()
-print("Name:", s_basic.name, "|", "Course:", s_basic.course)
+# s_basic = BasicStudent()
+# print("Name:", s_basic.name, "|", "Course:", s_basic.course)
 
 # -----------------------------------------------------------------------------
 # 2. The __init__ Constructor (Giving Each Object Its Own Data)
@@ -43,9 +55,9 @@ class Student:
 s1 = Student("Usman", "Python")
 s2 = Student("Ali", "C++")
 
-print("\n--- Student Records ---")
-print(f"Student 1: {s1.name} | Course: {s1.course}")
-print(f"Student 2: {s2.name} | Course: {s2.course}")
+# print("\n--- Student Records ---")
+# print(f"Student 1: {s1.name} | Course: {s1.course}")
+# print(f"Student 2: {s2.name} | Course: {s2.course}")
 
 # -----------------------------------------------------------------------------
 # 3. Encapsulation
