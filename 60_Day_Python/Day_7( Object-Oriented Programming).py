@@ -29,8 +29,8 @@ class House_Map:
 usman_house = House_Map()
 osama_house = House_Map()
 
-print(f"\nUsman House\nBasement: {usman_house.basement} | room: {usman_house.room} | kitchen: {usman_house.kitchen} | bathroom: {usman_house.bathroom}")
-print(f"\nOsama House\nBasement: {osama_house.basement} | room: {osama_house.room} | kitchen: {osama_house.kitchen} | bathroom: {osama_house.bathroom}")
+# print(f"\nUsman House\nBasement: {usman_house.basement} | room: {usman_house.room} | kitchen: {usman_house.kitchen} | bathroom: {usman_house.bathroom}")
+# print(f"\nOsama House\nBasement: {osama_house.basement} | room: {osama_house.room} | kitchen: {osama_house.kitchen} | bathroom: {osama_house.bathroom}")
 
 
 # Example 1: Student Class (Basic)
@@ -58,6 +58,23 @@ s2 = Student("Ali", "C++")
 # print("\n--- Student Records ---")
 # print(f"Student 1: {s1.name} | Course: {s1.course}")
 # print(f"Student 2: {s2.name} | Course: {s2.course}")
+
+# Example
+
+class Mobile:
+    def __init__(self, company):
+        self.company = company
+
+    def on_karo(self):
+        print(f"{self.company} ka mobile ON ho gaya")    
+
+# Object 1
+mera_mobile = Mobile("Apple")
+mera_mobile.on_karo()
+
+# Object 2
+dusra_mobile = Mobile("Samsung")
+dusra_mobile.on_karo()
 
 # -----------------------------------------------------------------------------
 # 3. Encapsulation
