@@ -184,7 +184,8 @@ print(my_car.full_name())
 """
 
 
-# Example 9: Car Class with show_detail() Method (Active Code)
+# Example 9: Car Class with show_detail() Method 
+'''
 class Car:
     def __init__(self, brand, color):
         self.brand = brand
@@ -199,3 +200,17 @@ car_2 = Car("Tata", "Gray")
 
 car_1.show_detail()
 car_2.show_detail()
+'''
+
+
+# Example 10: Laptop Class with laptop_detail() Method (Active Code)
+class Laptop:
+    def __init__(self, brand, ram):
+        self.brand = brand
+        self.ram = ram
+
+    def laptop_detail(self):
+        print(f"Brand: {self.brand} | Ram: {self.ram}")
+
+user_1 = Laptop("ThinkPad", "64GB")
+user_1.laptop_detail()
