@@ -138,6 +138,26 @@ print(my_new_car.model)
 
 print(my_car.full_name())
 
+
+
+class Car:
+    def __init__(self, brand, color):
+        self.brand = brand
+        self.color = color
+
+    def show_detail(self):
+        print(f"Car: {self.brand} | Color: {self.color}")        
+
+car_1 = Car("Tesla", "White")
+car_2 = Car("Tata", "Gray")
+
+car_1.show_detail()
+car_2.show_detail()
+
+
+
+
+
 # -----------------------------------------------------------------------------
 # 3. Encapsulation
 # -----------------------------------------------------------------------------
