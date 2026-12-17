@@ -1,39 +1,46 @@
-# =============================================================================
-# Day 8 — Object-Oriented Programming (Part 1: Class, Object & __init__)
-# =============================================================================
 """
+=============================================================================
+README: Day 8 & 9 — Object-Oriented Programming (Part 1)
+=============================================================================
+Author  : Usman Khan (Swat, Pakistan)
+Journey : 60-Day Python Learning Journey (DevOps & Automation)
+GitHub  : usmandesign01-sketch
+
+About This File:
+This file covers the fundamentals of Object-Oriented Programming (OOP) in
+Python from scratch in chronological learning order:
+1. Basic classes with fixed attributes
+2. Empty classes with manual attribute assignment (dot notation)
+3. Dynamic object initialization using __init__ and self
+4. Custom class methods (using return and print) to work with object data
+
 Key Concepts Covered:
 1. Class    : A blueprint or template for creating objects (written with Capital letter).
 2. Object   : An actual instance created from a class blueprint.
 3. __init__ : A special constructor method that runs automatically when an object is created.
 4. self     : Refers to the current object being created or accessed.
+5. Methods  : Functions defined inside a class that operate on object attributes.
+=============================================================================
 """
 
 
-# -----------------------------------------------------------------------------
+# =============================================================================
 # 1. Basic Class & Object (Fixed Attributes)
-# -----------------------------------------------------------------------------
+# =============================================================================
+# Example 1: Car Class (Fixed Attributes)
+"""
 class Car:
     color = "White"
     model = 1998
 
 
-# my_car = Car()
-# print("Model:", my_car.model, "|", "Color:", my_car.color)
+my_car = Car()
+print("Model:", my_car.model, "|", "Color:", my_car.color)
+"""
 
-class Car:
-    pass
-car_1 = Car()
-car_2 = Car()
 
-car_1.brand = "mehran"
-car_1.color = "White"
-
-car_2.brand = "alto"
-car_2.color = "Black"
-
-print(f"\n---Car Detail---\nBrand: {car_1.brand},\nColor: {car_1.color}\nBrand: {car_2.brand}\nColor: {car_2.color}")
-
+# Example 2: House Map Class (Fixed Attributes)
+"""
 class House_Map:
     basement = "Yes"
     room = 10
@@ -44,23 +51,50 @@ class House_Map:
 usman_house = House_Map()
 osama_house = House_Map()
 
-# print(f"\nUsman House\nBasement: {usman_house.basement} | room: {usman_house.room} | kitchen: {usman_house.kitchen} | bathroom: {usman_house.bathroom}")
-# print(f"\nOsama House\nBasement: {osama_house.basement} | room: {osama_house.room} | kitchen: {osama_house.kitchen} | bathroom: {osama_house.bathroom}")
+print(f"\nUsman House\nBasement: {usman_house.basement} | room: {usman_house.room} | kitchen: {usman_house.kitchen} | bathroom: {usman_house.bathroom}")
+print(f"\nOsama House\nBasement: {osama_house.basement} | room: {osama_house.room} | kitchen: {osama_house.kitchen} | bathroom: {osama_house.bathroom}")
+"""
 
 
-# Example 1: Student Class (Basic)
+# Example 3: Basic Student Class (Fixed Attributes)
+"""
 class BasicStudent:
     name = "Usman"
     course = "Python"
 
 
-# s_basic = BasicStudent()
-# print("Name:", s_basic.name, "|", "Course:", s_basic.course)
+s_basic = BasicStudent()
+print("Name:", s_basic.name, "|", "Course:", s_basic.course)
+"""
 
 
-# -----------------------------------------------------------------------------
-# 2. The __init__ Constructor (Giving Each Object Its Own Data)
-# -----------------------------------------------------------------------------
+# =============================================================================
+# 2. Empty Class & Manual Attribute Assignment (Dot Notation)
+# =============================================================================
+# Example 4: Car Class with Manual Attributes
+"""
+class Car:
+    pass
+
+
+car_1 = Car()
+car_2 = Car()
+
+car_1.brand = "mehran"
+car_1.color = "White"
+
+car_2.brand = "alto"
+car_2.color = "Black"
+
+print(f"\n---Car Detail---\nBrand: {car_1.brand},\nColor: {car_1.color}\nBrand: {car_2.brand}\nColor: {car_2.color}")
+"""
+
+
+# =============================================================================
+# 3. The __init__ Constructor & self (Giving Each Object Its Own Data)
+# =============================================================================
+# Example 5: Student Class with __init__
+"""
 class Student:
     def __init__(self, name, course):
         self.name = name
@@ -71,13 +105,17 @@ class Student:
 s1 = Student("Usman", "Python")
 s2 = Student("Ali", "C++")
 
-# print("\n--- Student Records ---")
-# print(f"Student 1: {s1.name} | Course: {s1.course}")
-# print(f"Student 2: {s2.name} | Course: {s2.course}")
+print("\n--- Student Records ---")
+print(f"Student 1: {s1.name} | Course: {s1.course}")
+print(f"Student 2: {s2.name} | Course: {s2.course}")
+"""
 
-# Example
 
-
+# =============================================================================
+# 4. Class Methods (Functions Inside a Class Using self)
+# =============================================================================
+# Example 6: Mobile Class with Custom Method
+"""
 class Mobile:
     def __init__(self, company):
         self.company = company
@@ -86,17 +124,18 @@ class Mobile:
         print(f"{self.company} ka mobile ON ho gaya")
 
 
-# # Object 1
-# mera_mobile = Mobile("Apple")
-# mera_mobile.on_karo()
+# Object 1
+mera_mobile = Mobile("Apple")
+mera_mobile.on_karo()
 
-# # Object 2
-# dusra_mobile = Mobile("Samsung")
-# dusra_mobile.on_karo()
+# Object 2
+dusra_mobile = Mobile("Samsung")
+dusra_mobile.on_karo()
+"""
 
-# Example: cricket match form
 
-
+# Example 7: Cricket Match Form with show_detail() Method
+"""
 class Cricket_form:
     def __init__(self, serial_num, name, ruppes, Mobile_num):
         self.serial_num = serial_num
@@ -111,14 +150,18 @@ class Cricket_form:
         print("Rs:", self.ruppes)
         print("Mobile_Num:", self.Mobile_num)
 
+
 # --- Class ke BAHAR ---
 person_1 = Cricket_form("01", "Usman Khan", 400, "03429434607")
 person_2 = Cricket_form("02", "Ali", 500, "033456055050")
 
 person_1.show_detail()   # Yeh khud-ba-khud person_1 ki 4 lines print kar dega!
 person_2.show_detail()   # Yeh khud-ba-khud person_2 ki 4 lines print kar dega!
+"""
 
 
+# Example 8: Car Class with Method Using return
+"""
 class Car:
     def __init__(self, brand, model):
         self.brand = brand
@@ -126,6 +169,7 @@ class Car:
 
     def full_name(self):
         return f"{self.brand} {self.model}"
+
 
 my_car = Car("Toyota", "Tata")
 
@@ -137,36 +181,21 @@ print(my_new_car.brand)
 print(my_new_car.model)
 
 print(my_car.full_name())
+"""
 
 
-
+# Example 9: Car Class with show_detail() Method (Active Code)
 class Car:
     def __init__(self, brand, color):
         self.brand = brand
         self.color = color
 
     def show_detail(self):
-        print(f"Car: {self.brand} | Color: {self.color}")        
+        print(f"Car: {self.brand} | Color: {self.color}")
+
 
 car_1 = Car("Tesla", "White")
 car_2 = Car("Tata", "Gray")
 
 car_1.show_detail()
 car_2.show_detail()
-
-
-
-
-
-# -----------------------------------------------------------------------------
-# 3. Encapsulation
-# -----------------------------------------------------------------------------
-# Matlab data ko chupa do, bahar se koi seedha change na kar sake. Like ATM hide our money, you can only out money through key
-
-
-class Bank:
-    def __init__(self):
-        self.__balance = 1000  # __ lagane se private ho gaya
-
-        def show_balance(self):
-            return self.__balance
