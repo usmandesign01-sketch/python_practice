@@ -119,6 +119,24 @@ person_1.show_detail()   # Yeh khud-ba-khud person_1 ki 4 lines print kar dega!
 person_2.show_detail()   # Yeh khud-ba-khud person_2 ki 4 lines print kar dega!
 
 
+class Car:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+    def full_name(self):
+        return f"{self.brand} {self.model}"
+
+my_car = Car("Toyota", "Tata")
+
+print(my_car.brand)
+print(my_car.model)
+
+my_new_car = Car("Corolo", "Safari")
+print(my_new_car.brand)
+print(my_new_car.model)
+
+print(my_car.full_name())
 
 # -----------------------------------------------------------------------------
 # 3. Encapsulation
