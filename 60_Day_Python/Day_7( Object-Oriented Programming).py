@@ -21,6 +21,18 @@ class Car:
 # my_car = Car()
 # print("Model:", my_car.model, "|", "Color:", my_car.color)
 
+class Car:
+    pass
+car_1 = Car()
+car_2 = Car()
+
+car_1.brand = "mehran"
+car_1.color = "White"
+
+car_2.brand = "alto"
+car_2.color = "Black"
+
+print(f"\n---Car Detail---\nBrand: {car_1.brand},\nColor: {car_1.color}\nBrand: {car_2.brand}\nColor: {car_2.color}")
 
 class House_Map:
     basement = "Yes"
