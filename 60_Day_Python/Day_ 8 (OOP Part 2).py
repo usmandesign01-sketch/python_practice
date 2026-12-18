@@ -21,10 +21,38 @@ class BankAccount:
             print(f"Deposit successful! {self.owner}'s balance is {self.balance}")
 
 # --- Class ke BAHAR ---
-acc1 = BankAccount("Usman", 11000)
-acc2 = BankAccount("Ali", 5000)
+# acc1 = BankAccount("Usman", 11000)
+# acc2 = BankAccount("Ali", 5000)
 
-acc1.withdraw(3000)
-acc2.withdraw(7000)
+# acc1.withdraw(3000)
+# acc2.withdraw(7000)
 
-acc1.deposit(0)
+# acc1.deposit(0)
+
+
+# ===================
+# inheritence
+# ===================
+
+
+
+
+# class Phone:
+#     def __init__(self):
+#         print("calling from phone...")
+
+# class SmartPhone(Phone):
+#     pass
+# s1 = SmartPhone()
+
+
+class Server:
+    def __init__(self):
+        print("Server is starting...")
+
+class Webserver(Server):
+    def host_website(self):
+        print("Hosting website on port 80...")
+
+server_1 = Webserver()
+server_1.host_website()
