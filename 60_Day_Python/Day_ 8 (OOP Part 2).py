@@ -1,0 +1,26 @@
+# Example 1: BankAccount Class (OOP Logic with withdraw & deposit)
+class BankAccount:
+    def __init__(self, owner, balance):
+        self.owner = owner
+        self.balance = balance
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            print("Invalid entry")
+        elif amount > self.balance:
+            print(f"Insufficient balance. {self.owner}'s balance is {self.balance}")
+        else:
+            self.balance -= amount
+            print(f"Withdraw successful! {self.owner}'s new balance is {self.balance}")
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f"Deposit successful! {self.owner}'s balance is {self.balance}")
+
+# --- Class ke BAHAR ---
+acc1 = BankAccount("Usman", 11000)
+acc2 = BankAccount("Ali", 5000)
+
+acc1.withdraw(3000)
+acc2.withdraw(7000)
+acc1.deposit(50000)
