@@ -56,3 +56,28 @@ class Webserver(Server):
 
 server_1 = Webserver()
 server_1.host_website()
+
+
+class Brother:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def ShowBrother(self):
+        print(f"Brother: {self.name} | age: {self.age}")
+
+class Sister(Brother):
+    def my_sister(self):
+        print(f"My sister {self.name} have age {self.age}")
+
+b1 = Brother("Sheheryar Khan", 30)
+b2 = Brother("Hamza Khan", 28)
+b3 = Brother("Osama Khan", 25)
+b4 = Brother("Usman Khan", 20)
+s1 = Sister("XYZ", "XX")
+
+b1.ShowBrother()
+b2.ShowBrother()
+b3.ShowBrother()
+b4.ShowBrother()
+s1.my_sister()
