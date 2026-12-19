@@ -45,7 +45,7 @@ class BankAccount:
 #     pass
 # s1 = SmartPhone()
 
-
+'''
 class Server:
     def __init__(self):
         print("Server is starting...")
@@ -56,8 +56,9 @@ class Webserver(Server):
 
 server_1 = Webserver()
 server_1.host_website()
+'''
 
-
+'''
 class Brother:
     def __init__(self, name, age):
         self.name = name
@@ -81,3 +82,40 @@ b2.ShowBrother()
 b3.ShowBrother()
 b4.ShowBrother()
 s1.my_sister()
+
+'''
+
+
+# ============================================================================================
+# example: inheritance
+# ============================================================================================
+
+class Car:
+    def start(self):
+        print("Car started")
+class Electric_Car(Car):
+    pass
+my_tesla = Electric_Car()
+my_tesla.start()
+
+class Animal:
+    def eat(self):
+        print("Eating Food....")
+
+class Dog(Animal):
+    pass
+
+d1 = Dog()
+d1.eat()
+
+
+class Animal:
+    def eat(self):
+        print("Eating Food....")
+
+class Dog(Animal):
+    def bark(self):
+        print("Barking...")
+
+d1 = Dog()
+d1.bark()
