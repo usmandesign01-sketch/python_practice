@@ -90,32 +90,51 @@ s1.my_sister()
 # example: inheritance
 # ============================================================================================
 
-class Car:
-    def start(self):
-        print("Car started")
-class Electric_Car(Car):
-    pass
-my_tesla = Electric_Car()
-my_tesla.start()
+# class Car:
+#     def start(self):
+#         print("Car started")
+# class Electric_Car(Car):
+#     pass
+# my_tesla = Electric_Car()
+# my_tesla.start()
+
+# class Animal:
+#     def eat(self):
+#         print("Eating Food....")
+
+# class Dog(Animal):
+#     pass
+
+# d1 = Dog()
+# d1.eat()
+
+
+# class Animal:
+#     def eat(self):
+#         print("Eating Food....")
+
+# class Dog(Animal):
+#     def bark(self):
+#         print("Barking...")
+
+# d1 = Dog()
+# d1.eat()
+# d1.bark()
+
 
 class Animal:
+    def __init__(self, name, food):
+        self.name = name
+        self.food = food
+
     def eat(self):
-        print("Eating Food....")
-
-class Dog(Animal):
-    pass
-
-d1 = Dog()
-d1.eat()
-
-
-class Animal:
-    def eat(self):
-        print("Eating Food....")
+        print(f"{self.name} is eating {self.food}....")
 
 class Dog(Animal):
     def bark(self):
-        print("Barking...")
+        print(f"{self.name} is barking...")
 
-d1 = Dog()
+d1 = Dog("Sheru", "Beef")
+d1.eat()
 d1.bark()
+
