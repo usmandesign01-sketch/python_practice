@@ -138,3 +138,25 @@ d1 = Dog("Sheru", "Beef")
 d1.eat()
 d1.bark()
 
+
+# ============================================================================================
+# super().__init__()
+# ============================================================================================
+
+class Animal:
+    def __init__(self, name, food):
+        self.name = name
+        self.food = food
+
+class Dog(Animal):
+    def __init__(self, name, food, breed):
+        super().__init__(name, food)   # Parent ko uska data bhej diya
+        self.breed = breed             # Apna extra data khud save kiya
+
+    def show_dog(self):
+        print(f"{self.name} ({self.breed}) eats {self.food}")
+
+d1 = Dog("Sheru", "Beef", "German Shepherd")
+d1.show_dog()
+
+
