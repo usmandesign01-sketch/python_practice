@@ -1,4 +1,33 @@
+"""
+=============================================================================
+README: Day 8 — Object-Oriented Programming (Part 2: Logic & Inheritance)
+=============================================================================
+Author  : Usman Khan (Swat, Pakistan)
+Journey : 60-Day Python Learning Journey (DevOps & Automation)
+GitHub  : usmandesign01-sketch
+
+About This File:
+This file builds upon OOP fundamentals by combining conditional logic inside
+class methods (BankAccount) and introducing Inheritance in chronological
+order:
+1. Stateful OOP Logic (BankAccount with deposit and withdraw rules)
+2. Basic Single Inheritance (Parent -> Child using pass)
+3. Extending Child Classes with custom methods
+4. Inheriting Parent __init__ attributes and using super().__init__()
+
+Key Concepts Covered:
+1. Stateful Methods : Updating object attributes (self.balance) with if/elif/else.
+2. Inheritance      : Reusing attributes and methods from a Parent class in a Child class.
+3. Method Extension : Adding new methods specific to the Child class.
+4. super().__init__ : Calling the Parent constructor inside a Child constructor to add extra attributes.
+=============================================================================
+"""
+
+# =============================================================================
+# 1. Stateful OOP Logic (Methods with Decision-Making)
+# =============================================================================
 # Example 1: BankAccount Class (OOP Logic with withdraw & deposit)
+"""
 class BankAccount:
     def __init__(self, owner, balance):
         self.owner = owner
@@ -14,38 +43,68 @@ class BankAccount:
             print(f"Withdraw successful! {self.owner}'s new balance is {self.balance}")
 
     def deposit(self, amount):
-        if amount<= 0:
+        if amount <= 0:
             print("Invalid deposit amount")
         else:
             self.balance += amount
             print(f"Deposit successful! {self.owner}'s balance is {self.balance}")
 
 # --- Class ke BAHAR ---
-# acc1 = BankAccount("Usman", 11000)
-# acc2 = BankAccount("Ali", 5000)
+acc1 = BankAccount("Usman", 11000)
+acc2 = BankAccount("Ali", 5000)
 
-# acc1.withdraw(3000)
-# acc2.withdraw(7000)
+acc1.withdraw(3000)
+acc2.withdraw(7000)
 
-# acc1.deposit(0)
+acc1.deposit(0)
+"""
 
+# =============================================================================
+# 2. Basic Inheritance (Parent -> Child Using pass)
+# =============================================================================
+# Example 2: Phone & SmartPhone (Basic Inheritance)
+"""
+class Phone:
+    def __init__(self):
+        print("calling from phone...")
 
-# ===================
-# inheritence
-# ===================
+class SmartPhone(Phone):
+    pass
 
+s1 = SmartPhone()
+"""
 
+# Example 3: Car & Electric_Car (Basic Inheritance)
+"""
+class Car:
+    def start(self):
+        print("Car started")
 
+class Electric_Car(Car):
+    pass
 
-# class Phone:
-#     def __init__(self):
-#         print("calling from phone...")
+my_tesla = Electric_Car()
+my_tesla.start()
+"""
 
-# class SmartPhone(Phone):
-#     pass
-# s1 = SmartPhone()
+# Example 4: Animal & Dog (Basic Inheritance)
+"""
+class Animal:
+    def eat(self):
+        print("Eating Food....")
 
-'''
+class Dog(Animal):
+    pass
+
+d1 = Dog()
+d1.eat()
+"""
+
+# =============================================================================
+# 3. Extending Child Classes with New Methods
+# =============================================================================
+# Example 5: Server & Webserver (Child Method)
+"""
 class Server:
     def __init__(self):
         print("Server is starting...")
@@ -56,9 +115,28 @@ class Webserver(Server):
 
 server_1 = Webserver()
 server_1.host_website()
-'''
+"""
 
-'''
+# Example 6: Animal & Dog (Inherited eat() + Child bark())
+"""
+class Animal:
+    def eat(self):
+        print("Eating Food....")
+
+class Dog(Animal):
+    def bark(self):
+        print("Barking...")
+
+d1 = Dog()
+d1.eat()
+d1.bark()
+"""
+
+# =============================================================================
+# 4. Inheriting Parent __init__ Attributes & super().__init__()
+# =============================================================================
+# Example 7: Brother & Sister (Inheriting Parent __init__)
+"""
 class Brother:
     def __init__(self, name, age):
         self.name = name
@@ -82,46 +160,10 @@ b2.ShowBrother()
 b3.ShowBrother()
 b4.ShowBrother()
 s1.my_sister()
+"""
 
-'''
-
-
-# ============================================================================================
-# example: inheritance
-# ============================================================================================
-
-# class Car:
-#     def start(self):
-#         print("Car started")
-# class Electric_Car(Car):
-#     pass
-# my_tesla = Electric_Car()
-# my_tesla.start()
-
-# class Animal:
-#     def eat(self):
-#         print("Eating Food....")
-
-# class Dog(Animal):
-#     pass
-
-# d1 = Dog()
-# d1.eat()
-
-
-# class Animal:
-#     def eat(self):
-#         print("Eating Food....")
-
-# class Dog(Animal):
-#     def bark(self):
-#         print("Barking...")
-
-# d1 = Dog()
-# d1.eat()
-# d1.bark()
-
-
+# Example 8: Animal & Dog (Inheriting Parent __init__ Attributes)
+"""
 class Animal:
     def __init__(self, name, food):
         self.name = name
@@ -137,12 +179,9 @@ class Dog(Animal):
 d1 = Dog("Sheru", "Beef")
 d1.eat()
 d1.bark()
+"""
 
-
-# ============================================================================================
-# super().__init__()
-# ============================================================================================
-
+# Example 9: Animal & Dog with super().__init__() (Active Code)
 class Animal:
     def __init__(self, name, food):
         self.name = name
@@ -158,5 +197,3 @@ class Dog(Animal):
 
 d1 = Dog("Sheru", "Beef", "German Shepherd")
 d1.show_dog()
-
-
