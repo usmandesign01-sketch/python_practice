@@ -229,3 +229,15 @@ class MathTeacher(Teacher):
 
 teacher_1 = MathTeacher("Ahmed Ali", "Maths")
 
+class Car:
+    def __init__(self, color):
+        self.color = color
+        print(f"Car Color: {self.color}")
+
+class Sport_car(Car):
+    def __init__(self, color, speed):
+        super().__init__(color)
+        self.speed = speed
+        print(f"Speed: {self.speed}")
+
+car_1 = Sport_car("Red", 250)
