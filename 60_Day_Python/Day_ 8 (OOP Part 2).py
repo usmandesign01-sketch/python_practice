@@ -131,6 +131,22 @@ d1 = Dog()
 d1.eat()
 d1.bark()
 """
+'''
+class Teacher:
+    def __init__(self, name):
+        self.name = name
+
+    def parhana (self):
+        print("Teacher parha raha hai")
+
+class MathTeacher(Teacher):
+    def math_parhana(self):
+        print("Maths parha raha hun")
+
+teacher_1 = MathTeacher("Sir Ahmed")
+teacher_1.parhana()
+teacher_1.math_parhana()'''
+
 
 # =============================================================================
 # 4. Inheriting Parent __init__ Attributes & super().__init__()
@@ -181,7 +197,7 @@ d1.eat()
 d1.bark()
 """
 
-# Example 9: Animal & Dog with super().__init__() (Active Code)
+# Example 9: Animal & Dog with super().__init__() 
 class Animal:
     def __init__(self, name, food):
         self.name = name
