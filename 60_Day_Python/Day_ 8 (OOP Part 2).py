@@ -197,7 +197,8 @@ d1.eat()
 d1.bark()
 """
 
-# Example 9: Animal & Dog with super().__init__() 
+# Example 9: Animal & Dog with super().__init__()
+'''
 class Animal:
     def __init__(self, name, food):
         self.name = name
@@ -213,3 +214,18 @@ class Dog(Animal):
 
 d1 = Dog("Sheru", "Beef", "German Shepherd")
 d1.show_dog()
+'''
+
+class Teacher:
+    def __init__(self, name):
+        self.name = name
+        print(f"Name: {self.name}")
+
+class MathTeacher(Teacher):
+    def __init__(self, name, subject):
+        super().__init__(name)
+        self.subject = subject
+        print(f"Subject: {self.subject}")
+
+teacher_1 = MathTeacher("Ahmed Ali", "Maths")
+
