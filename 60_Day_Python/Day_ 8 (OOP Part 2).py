@@ -241,3 +241,38 @@ class Sport_car(Car):
         print(f"Speed: {self.speed}")
 
 car_1 = Sport_car("Red", 250)
+
+
+
+
+
+# --- Aaj ka kaam - Day 8 Part 2 ---
+# Polymorphism + Encapsulation
+
+print("--- Polymorphism ---")
+
+class MathTeacher:
+    def parhao(self):
+        print("Main Maths parhata hoon")
+
+class EnglishTeacher:
+    def parhao(self):
+        print("Main English parhata hoon")
+
+t2 = MathTeacher()
+t3 = EnglishTeacher()
+t2.parhao()
+t3.parhao()
+
+print("--- Encapsulation ---")
+
+class Student:
+    def __init__(self, naam, password):
+        self.naam = naam
+        self.__password = password
+
+    def password_dikhao(self):
+        print("Tumhara password hai:", self.__password)
+
+s1 = Student("Usman", "1234")
+s1.password_dikhao()
