@@ -364,3 +364,47 @@ z.chai_banao()
 
 # naam ek hai chai_banao kaam alag alag
 # ye polymorphism hai
+
+
+
+
+
+
+
+
+
+
+# day 8 - akhri code
+# by usman khan
+# cricket wali misaal
+
+# ek naam khelo lekin sab alag khelte hai
+
+class Player:
+    def khelo(self):
+        print("player khel raha hai")
+
+class Babar(Player):
+    def khelo(self):
+        print("babar batting kar raha hai")
+
+class Shaheen(Player):
+    def khelo(self):
+        print("shaheen bowling kar raha hai")
+
+class Rizwan(Player):
+    def khelo(self):
+        print("rizwan keeping kar raha hai")
+
+# ab sab ko bulate hai
+p1 = Babar()
+p2 = Shaheen()
+p3 = Rizwan()
+
+p1.khelo()
+p2.khelo()
+p3.khelo()
+
+# ek naam khelo kaam teen alag
+# bas yehi polymorphism hai
+# aaj ka kaam khatam
