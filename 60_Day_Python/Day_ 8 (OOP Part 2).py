@@ -276,3 +276,46 @@ class Student:
 
 s1 = Student("Usman", "1234")
 s1.password_dikhao()
+
+
+
+
+
+
+
+
+
+# day 8 - dosra code
+# by usman khan
+# polymorphism ka dosra example
+
+# ek naam chalao() lekin sab ka kaam alag
+
+class Gari:
+    def chalao(self):
+        print("gari chal rahi hai")
+
+class Car(Gari):
+    def chalao(self):
+        print("car aram se chal rahi hai")
+
+class Bike(Gari):
+    def chalao(self):
+        print("bike tez chal rahi hai")
+
+class Cycle(Gari):
+    def chalao(self):
+        print("cycle ahista chal rahi hai")
+
+# ab teeno ko chalate hai
+c1 = Car()
+c2 = Bike()
+c3 = Cycle()
+
+c1.chalao()
+c2.chalao()
+c3.chalao()
+
+# dekha naam ek hai chalao lekin kaam alag alag
+# yehi polymorphism hai
+
