@@ -319,3 +319,48 @@ c3.chalao()
 # dekha naam ek hai chalao lekin kaam alag alag
 # yehi polymorphism hai
 
+
+
+
+
+
+
+
+
+
+
+
+
+# day 8 - teesra code
+# by usman khan
+# chai wali misaal
+
+# ek hi baat chai banao lekin sab ka tareeqa alag
+
+class GharWala:
+    def chai_banao(self):
+        print("chai ban gayi")
+
+class Abbu(GharWala):
+    def chai_banao(self):
+        print("abbu bahar se chai le aye")
+
+class Ammi(GharWala):
+    def chai_banao(self):
+        print("ammi ne ghar me chai bana di")
+
+class Me(GharWala):
+    def chai_banao(self):
+        print("me ne doodh garam kar ke chai banai")
+
+# ab sab se chai mangte hai
+x = Abbu()
+y = Ammi()
+z = Me()
+
+x.chai_banao()
+y.chai_banao()
+z.chai_banao()
+
+# naam ek hai chai_banao kaam alag alag
+# ye polymorphism hai
