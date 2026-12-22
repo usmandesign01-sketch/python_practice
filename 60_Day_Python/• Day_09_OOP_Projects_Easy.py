@@ -27,3 +27,34 @@ t1 = Tasbeeh()
 t1.click()
 t1.click()
 t1.reset()
+
+
+# =============================================================================
+# Project 02: Mobile Battery Manager 
+# =============================================================================
+'''
+class MobileBattery:
+    def __init__(self):
+        self.battery = 50
+
+    def use_phone(self, percent):
+        if percent >= self.battery:
+            self.battery = 0
+            print("Battery dead (0%)! Please charge.")
+        else:
+            self.battery -= percent
+            print(f"Battery remaining: {self.battery}%")
+
+    def charge(self, percent):
+        self.battery += percent
+        if self.battery > 100:
+            self.battery = 100
+        print(f"Battery charged to: {self.battery}%")
+
+
+# --- Class ke BAHAR ---
+m1 = MobileBattery()
+m1.use_phone(30)
+m1.charge(90)
+m1.use_phone(120)
+'''
