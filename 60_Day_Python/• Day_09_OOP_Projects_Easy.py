@@ -60,7 +60,7 @@ m1.use_phone(120)
 '''
 
 # banking system
-
+'''
 class Account:
     def __init__(self, name, balance):
         self.name = name
@@ -77,4 +77,26 @@ class Account:
 
 acc1 = Account("usman", 15000)
 acc1.credit(5000)
-acc1.debit(100)
+acc1.debit(100)'''
+
+class Customer: # Class
+    def __init__(self, name, total_bill):
+        self.name = name
+        self.total_bill = total_bill
+        self.paid = 0
+
+    def add_payment(self, paid):
+        self.paid += paid
+
+    def remaining_bill(self):
+        return self.total_bill - self.paid
+
+
+    def show(self):
+        print(f"Name: {self.name}\nTotal Bill: {self.total_bill}\nPaid: {self.paid}\nRemaining Bill: {self.remaining_bill()}")
+
+c1 = Customer("Usman Khan", 15000) # Object
+c1.add_payment(3000)
+c1.add_payment(3000)
+c1.remaining_bill()
+c1.show()
