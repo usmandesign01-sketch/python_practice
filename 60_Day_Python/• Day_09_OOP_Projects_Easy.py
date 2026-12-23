@@ -11,22 +11,22 @@ GitHub  : usmandesign01-sketch
 # =============================================================================
 # Project 01: Digital Tasbeeh Counter
 # =============================================================================
-class Tasbeeh:
-    def __init__(self):
-        self.count = 0
+# class Tasbeeh:
+#     def __init__(self):
+#         self.count = 0
 
-    def click(self):
-        self.count += 1
-        print(f"Count: {self.count}")
+#     def click(self):
+#         self.count += 1
+#         print(f"Count: {self.count}")
 
-    def reset(self):
-        self.count = 0
-        print("Tasbeeh reset to 0")
+#     def reset(self):
+#         self.count = 0
+#         print("Tasbeeh reset to 0")
 
-t1 = Tasbeeh()
-t1.click()
-t1.click()
-t1.reset()
+# t1 = Tasbeeh()
+# t1.click()
+# t1.click()
+# t1.reset()
 
 
 # =============================================================================
@@ -79,6 +79,8 @@ acc1 = Account("usman", 15000)
 acc1.credit(5000)
 acc1.debit(100)'''
 
+'''
+# how to make class and object
 class Customer: # Class
     def __init__(self, name, total_bill):
         self.name = name
@@ -100,3 +102,27 @@ c1.add_payment(3000)
 c1.add_payment(3000)
 c1.remaining_bill()
 c1.show()
+'''
+
+
+# Inheritence
+
+class Window:
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+
+    def area(self):
+        return self.length * self.width
+
+class SlidingWindow(Window):
+    def show(self):
+        print("Hi")
+
+
+w1 = SlidingWindow(3,2)
+
+print(w1.area())
+(w1.show())
+
+
