@@ -107,22 +107,40 @@ c1.show()
 
 # Inheritence
 
-class Window:
-    def __init__(self, length, width):
-        self.length = length
-        self.width = width
+# class Window:
+#     def __init__(self, length, width):
+#         self.length = length
+#         self.width = width
 
-    def area(self):
-        return self.length * self.width
+#     def area(self):
+#         return self.length * self.width
 
-class SlidingWindow(Window):
-    def show(self):
-        print("Hi")
-
-
-w1 = SlidingWindow(3,2)
-
-print(w1.area())
-(w1.show())
+# class SlidingWindow(Window):
+#     def show(self):
+#         print("Hi")
 
 
+# w1 = SlidingWindow(3,2)
+
+# print(w1.area())
+# (w1.show())
+
+
+class Customer:
+    def __init__(self, name, total_bill):
+        self.name = name
+        self.total_bill = total_bill
+
+class VIP(Customer):
+    def __init__(self, name, total_bill):
+        super().__init__(name, total_bill)
+
+    def discount(self):
+        return self.total_bill * 10 / 100
+
+    def final_bill(self):
+        return self.total_bill - self.discount
+
+c1 = VIP("usman", 1200)
+print(c1.discount())
+print(c1.final_bill())
