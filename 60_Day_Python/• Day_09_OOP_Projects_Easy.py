@@ -30,7 +30,7 @@ t1.reset()
 
 
 # =============================================================================
-# Project 02: Mobile Battery Manager 
+# Project 02: Mobile Battery Manager
 # =============================================================================
 '''
 class MobileBattery:
@@ -58,3 +58,23 @@ m1.use_phone(30)
 m1.charge(90)
 m1.use_phone(120)
 '''
+
+# banking system
+
+class Account:
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+        print(f"Name: {self.name}\nCurrent Amount: {balance}")
+
+    def credit(self, amount):
+        self.balance += amount
+        print(f"{amount} Credited. New balance {self.balance}")
+
+    def debit(self, amount):
+        self.balance -= amount
+        print(f"{amount} debited. New balance {self.balance}")
+
+acc1 = Account("usman", 15000)
+acc1.credit(5000)
+acc1.debit(100)
