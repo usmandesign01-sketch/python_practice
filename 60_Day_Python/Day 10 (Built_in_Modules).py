@@ -3,4 +3,10 @@
 import datetime
 
 time = datetime.datetime.now()
-print(time)
+print("\nCurrent time: ",time)
+print()
+import random
+print("Random Generated Number: ",random.randint(1, 100))
+
+servers = ["Server-1", "Server-2", "Server-3", "Server-4"]
+print(random.choice(servers))
