@@ -1,25 +1,57 @@
-# Date: 26-Dec-2026
-# Python Built-in Modules (import)
+"""
+=============================================================================
+README: Day 10 — Python Built-in Modules (datetime, random, os)
+=============================================================================
+Author  : Usman Khan (Swat, Pakistan)
+Date    : 26-Dec-2026
+Journey : 60-Day Python Learning Journey
+GitHub  : usmandesign01-sketch
 
-# ==================================================================
+About This File:
+This file covers essential Python built-in modules in chronological order:
+1. datetime : Fetching the current system date and time.
+2. random   : Generating random integers and selecting random items from a list.
+3. os       : Inspecting current working directory, listing files, and
+              safely creating, renaming, and deleting folders with exception handling.
+
+Key Concepts Covered:
+1. import               : Loading built-in Python modules into a script.
+2. datetime.now()       : Getting the exact current date and timestamp.
+3. random.randint()     : Generating random numbers within a given range.
+4. os.getcwd()/listdir(): Checking the active directory path and viewing its contents.
+5. os.mkdir/rename/rmdir: Managing directories safely using try/except blocks.
+=============================================================================
+"""
+
+# =============================================================================
+# 1. The datetime Module (Date & Time Operations)
+# =============================================================================
+# Example 1: Getting Current Date and Time
 """
 import datetime
 
 time = datetime.datetime.now()
-print("\nCurrent time: ",time)
+print("\nCurrent time: ", time)
 print()
 """
 
-# ==================================================================
+# =============================================================================
+# 2. The random Module (Random Numbers & Choices)
+# =============================================================================
+# Example 2: Generating Random Numbers and Selecting Random Items
 """
 import random
-print("Random Generated Number: ",random.randint(1, 100))
+
+print("Random Generated Number: ", random.randint(1, 100))
 
 servers = ["Server-1", "Server-2", "Server-3", "Server-4"]
 print(random.choice(servers))
 """
 
-# ==================================================================
+# =============================================================================
+# 3. The os Module (Directory Inspection & Folder Management)
+# =============================================================================
+# Example 3: Checking Current Working Directory and Listing Files
 """
 import os
 
@@ -32,8 +64,8 @@ files = os.listdir()
 print("All Files:", files)
 """
 
-# ==================================================================
-
+# Example 4: Creating Folders Safely with try/except (FileExistsError)
+"""
 import os
 
 try:
@@ -42,4 +74,14 @@ try:
     os.mkdir("os")
 except FileExistsError:
     print("Folder pehle se maujood hai")
+"""
 
+# Example 5: Renaming and Removing a Folder Safely 
+import os
+
+try:
+    # os.rename("hi", "How are you")
+    os.rmdir("How are you")
+    print("Folder successfully removed!")
+except FileNotFoundError:
+    print("Folder maujood nahi hai (pehle hi delete ho chuka hai).")
