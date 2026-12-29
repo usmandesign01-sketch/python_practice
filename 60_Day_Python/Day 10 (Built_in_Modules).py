@@ -104,3 +104,14 @@ print("Time", dt.datetime.now())
 # Tareeqa 3: Poora Toolbox Nahi, Sirf 1 Khaas Tool Mangwana (from module import tool)
 from math import sqrt
 print(sqrt(16))
+
+# =============================================================================
+# Exercise (Sirf import ke 3 Tareeqon Par)
+# =============================================================================
+import math
+import math as m
+from math import pi
+
+print(math.pow(9,2))
+print(m.sqrt(81))
+print(pi)
