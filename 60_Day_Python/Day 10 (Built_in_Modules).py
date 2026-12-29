@@ -76,12 +76,31 @@ except FileExistsError:
     print("Folder pehle se maujood hai")
 """
 
-# Example 5: Renaming and Removing a Folder Safely 
-import os
+# Example 5: Renaming and Removing a Folder Safely
+# import os
 
-try:
-    # os.rename("hi", "How are you")
-    os.rmdir("How are you")
-    print("Folder successfully removed!")
-except FileNotFoundError:
-    print("Folder maujood nahi hai (pehle hi delete ho chuka hai).")
+# try:
+#     # os.rename("hi", "How are you")
+#     os.rmdir("How are you")
+#     print("Folder successfully removed!")
+# except FileNotFoundError:
+#     print("Folder maujood nahi hai (pehle hi delete ho chuka hai).")
+
+
+# =============================================================================
+# 3 way to import module
+# =============================================================================
+
+# Tareeqa 1: Poora Toolbox Mangwana (import module_name)
+
+import datetime
+print(datetime.datetime.now())
+
+# Tareeqa 2: Toolbox Ko Chota Naam Dena (import module_name as short_name)
+
+import datetime as dt
+print("Time", dt.datetime.now())
+
+# Tareeqa 3: Poora Toolbox Nahi, Sirf 1 Khaas Tool Mangwana (from module import tool)
+from math import sqrt
+print(sqrt(16))
