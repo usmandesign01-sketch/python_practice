@@ -111,10 +111,18 @@ print(sqrt(16))
 """
 
 # Example 7: Exercise on All 3 Import Styles Using math Module (Active Code)
-import math
-import math as m
-from math import pi
+# import math
+# import math as m
+# from math import pi
 
-print(math.pow(9, 2))
-print(m.sqrt(81))
-print(pi)
+# print(math.pow(9, 2))
+# print(m.sqrt(81))
+# print(pi)
+
+import calculator
+import calculator as calc
+from calculator import add
+
+print(calculator.add(4,4))
+print(calc.sub(5,3))
+print(add(3,7))
