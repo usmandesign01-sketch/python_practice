@@ -18,3 +18,9 @@ except FileExistsError:
     print("Folder 'Backup_Box' pehle se maujood hai.")
 
 shutil.move("a-backup.txt", "Backup_Box/a-backup.txt")
+
+
+import sys
+
+print(sys.version)
+print(sys.platform)
