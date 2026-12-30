@@ -26,8 +26,21 @@
 # print(sys.platform)
 
 
-import subprocess
+# import subprocess
 
-subprocess.run("echo Hello from Terminal!", shell=True)
-subprocess.run("python --version", shell=True)
-subprocess.run("dir", shell=True)
+# subprocess.run("echo Hello from Terminal!", shell=True)
+# subprocess.run("python --version", shell=True)
+# subprocess.run("dir", shell=True)
+
+
+
+import json
+
+profile = {"name": "Usman", "city": "Swat", "day": 11}
+
+with open("profile.json", "w") as f:
+    json.dump(profile, f)
+
+with open("profile.json", "r") as f:
+    result = json.load(f)
+    print(result["city"])
